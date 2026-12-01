@@ -1,6 +1,6 @@
 {
   "fecha": "2026-11-30",
-  "generado": "2026-11-30T17:49:07-06:00",
+  "generado": "2026-11-30T23:05:13-06:00",
   "pais": "mx",
   "publicadas": "3days",
   "consultas": [
@@ -59,7 +59,7 @@
   ],
   "portal_empleo": {
     "url": "https://www.empleo.gob.mx",
-    "consultado": "2026-11-30T17:49:07-06:00",
+    "consultado": "2026-11-30T23:05:13-06:00",
     "publicadas_desde": "2026-11-27",
     "terminos": [
       "analista",
@@ -75,7 +75,7 @@
         "estado": "Ciudad de México",
         "paginas": 3,
         "revisadas": 150,
-        "recientes": 104,
+        "recientes": 108,
         "coinciden": 2
       },
       {
@@ -96,7 +96,7 @@
         "estado": "Tlaxcala",
         "paginas": 1,
         "revisadas": 50,
-        "recientes": 12,
+        "recientes": 14,
         "coinciden": 0
       },
       {
@@ -107,14 +107,9 @@
         "coinciden": 0
       }
     ],
-    "nuevas": 2
+    "nuevas": 0
   },
-  "errores": [
-    {
-      "fuente": "JSearch",
-      "error": "profesor finanzas economía: HTTP 503: {\"status\":\"ERROR\",\"request_id\":\"4693849c-07ec-4162-8a2d-018fec7ac6fd\",\"error\":{\"message\":\"Temporary error, please try again.\",\"code\":503}}"
-    }
-  ],
+  "errores": [],
   "total": 23,
   "sin_especificar": 21,
   "por_portal": {
