@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-01",
-  "generado": "2026-12-01T21:07:08-06:00",
+  "fecha": "2026-12-02",
+  "generado": "2026-12-02T02:27:49-06:00",
   "pais": "mx",
   "publicadas": "3days",
   "consultas": [
@@ -61,8 +61,8 @@
   ],
   "portal_empleo": {
     "url": "https://www.empleo.gob.mx",
-    "consultado": "2026-12-01T21:07:08-06:00",
-    "publicadas_desde": "2026-11-28",
+    "consultado": "2026-12-02T02:27:49-06:00",
+    "publicadas_desde": "2026-11-29",
     "terminos": [
       "analista",
       "contable",
@@ -77,28 +77,28 @@
         "estado": "Ciudad de México",
         "paginas": 3,
         "revisadas": 150,
-        "recientes": 143,
-        "coinciden": 4
+        "recientes": 144,
+        "coinciden": 2
       },
       {
         "estado": "Estado de México",
         "paginas": 2,
         "revisadas": 100,
-        "recientes": 85,
-        "coinciden": 3
+        "recientes": 83,
+        "coinciden": 2
       },
       {
         "estado": "Hidalgo",
         "paginas": 6,
-        "revisadas": 287,
+        "revisadas": 284,
         "recientes": 258,
-        "coinciden": 4
+        "coinciden": 5
       },
       {
         "estado": "Tlaxcala",
         "paginas": 1,
         "revisadas": 50,
-        "recientes": 4,
+        "recientes": 5,
         "coinciden": 0
       },
       {
@@ -109,13 +109,13 @@
         "coinciden": 0
       }
     ],
-    "nuevas": 11
+    "nuevas": 8
   },
   "errores": [],
-  "total": 27,
+  "total": 24,
   "sin_especificar": 16,
   "por_portal": {
-    "Portal del Empleo": 11,
+    "Portal del Empleo": 8,
     "Jobrapido.com": 7,
     "Glassdoor": 5,
     "Recruit.net": 2,
@@ -270,22 +270,6 @@
       ]
     },
     {
-      "puesto": "Auxiliar Contable – Contabilidad Fiscal | Flexible Horario",
-      "empresa": "GIM DESARROLLOS",
-      "ubicacion": "sin especificar",
-      "estado": "sin especificar",
-      "modalidad": "no remoto",
-      "sueldo": null,
-      "fecha_publicacion": "hace 1 día",
-      "portal": "Jobrapido.com",
-      "liga": "https://mx.jobrapido.com/jobpreview/5294385674089136128",
-      "tambien_en": [],
-      "extracto": "GIM DESARROLLOS busca un Auxiliar Contable para realizar contabilidad fiscal de personas morales, cálculo y presentación de ISR e IVA, DIOT y estados financieros. El rol implica registro de pólizas, conciliaciones y atención de requerimientos SAT, con horario de lunes a viernes.…",
-      "busquedas": [
-        "auxiliar contable"
-      ]
-    },
-    {
       "puesto": "Auxiliar Contable Bilingüe",
       "empresa": "VELDERRAIN SAENZ Y ASOCIADOS",
       "ubicacion": "sin especificar",
@@ -297,6 +281,22 @@
       "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010339893328",
       "tambien_en": [],
       "extracto": "Descripción de la Empresa En Velderrain Sáenz y Asociados somos una firma mexicana de servicios profesionales con 20 años de experiencia, nos especializamos en contabilidad corporativa, auditoría, cumplimiento (compliance) y valuación, brindando soluciones estratégicas de alto…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "Auxiliar Contable – Contabilidad Fiscal | Flexible Horario",
+      "empresa": "GIM DESARROLLOS",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 1 día",
+      "portal": "Jobrapido.com",
+      "liga": "https://mx.jobrapido.com/jobpreview/5294385674089136128",
+      "tambien_en": [],
+      "extracto": "GIM DESARROLLOS busca un Auxiliar Contable para realizar contabilidad fiscal de personas morales, cálculo y presentación de ISR e IVA, DIOT y estados financieros. El rol implica registro de pólizas, conciliaciones y atención de requerimientos SAT, con horario de lunes a viernes.…",
       "busquedas": [
         "auxiliar contable"
       ]
@@ -350,22 +350,6 @@
       ]
     },
     {
-      "puesto": "Auxiliar Contable/ Experiencia En Registro De Pólizas Contables/ $15,000 Mensuales/ Lunes A Viernes",
-      "empresa": "Expertise",
-      "ubicacion": "sin especificar",
-      "estado": "sin especificar",
-      "modalidad": "no remoto",
-      "sueldo": null,
-      "fecha_publicacion": "hace 2 días",
-      "portal": "Jobrapido.com",
-      "liga": "https://mx.jobrapido.com/jobpreview/6841411728509501440",
-      "tambien_en": [],
-      "extracto": "Importante Grupo de empresas, especializada en diversos giros (combustibles e inmobiliario), se encuentra en búsqueda de: \\\"AUXILIAR CONTABLE\\\" Actividades: - Registro de pólizas contables (INDISPENSABLE) - Apoyo en conciliaciones bancarias - Validación y seguimiento de…",
-      "busquedas": [
-        "auxiliar contable"
-      ]
-    },
-    {
       "puesto": "Auxiliar Administrativo/ Contable",
       "empresa": "Peregrina Autromotriz Lujo",
       "ubicacion": "sin especificar",
@@ -377,6 +361,22 @@
       "liga": "https://mx.jobrapido.com/jobpreview/2885553609724919808",
       "tambien_en": [],
       "extracto": "• *Vacante: Auxiliar Administrativo - Contable** Peregrina Angelópolis En **Peregrina Angelópolis** buscamos integrar a nuestro equipo a un(a) **Auxiliar Administrativo - Contable**, con enfoque en el orden, control y correcta gestión de la información financiera y…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "Auxiliar Contable/ Experiencia En Registro De Pólizas Contables/ $15,000 Mensuales/ Lunes A Viernes",
+      "empresa": "Expertise",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 2 días",
+      "portal": "Jobrapido.com",
+      "liga": "https://mx.jobrapido.com/jobpreview/6841411728509501440",
+      "tambien_en": [],
+      "extracto": "Importante Grupo de empresas, especializada en diversos giros (combustibles e inmobiliario), se encuentra en búsqueda de: \\\"AUXILIAR CONTABLE\\\" Actividades: - Registro de pólizas contables (INDISPENSABLE) - Apoyo en conciliaciones bancarias - Validación y seguimiento de…",
       "busquedas": [
         "auxiliar contable"
       ]
@@ -495,48 +495,32 @@
     },
     {
       "puesto": "Auxiliar Contable",
-      "empresa": "GRUPO CONSTRUCTOR INDUSTRIAL OIL & GAS",
-      "ubicacion": "Miguel Hidalgo, Ciudad de México",
+      "empresa": "HERI CONTADORES Y ASOCIADOS S.C.",
+      "ubicacion": "Azcapotzalco, Ciudad de México",
       "estado": "Ciudad de México",
       "modalidad": "no remoto",
-      "sueldo": "$16,000 al mes",
-      "fecha_publicacion": "2026-12-01",
+      "sueldo": "$12,000 – $14,000 al mes",
+      "fecha_publicacion": "2026-11-30",
       "portal": "Portal del Empleo",
-      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21277610-AUXILIAR-CONTABLE",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21182104-AUXILIAR-CONTABLE",
       "tambien_en": [],
-      "extracto": "En GCI buscamos un Auxiliar Contable organizado, responsable y con atención al detalle, que contribuya al correcto control y registro de las operaciones financieras de la empresa. Este puesto es fundamental para garantizar la confiabilidad de la información contable y respaldar…",
+      "extracto": "Requisitos Educación: Licenciatura en contabilidad (pasante o recién egresado) Experiencia : 1 Año en Contabilidad General Sexo: Mujer Conocimientos : Aspel COI y Oficce ( Dominio de Excell ) Habilidad para trabajar en equipo y de manera independiente. Excelente organización y…",
       "busquedas": [
         "contable"
       ]
     },
     {
-      "puesto": "Analista de Precios Unitarios",
-      "empresa": "GRUPO CONSTRUCTOR INDUSTRIAL OIL & GAS",
-      "ubicacion": "Miguel Hidalgo, Ciudad de México",
-      "estado": "Ciudad de México",
+      "puesto": "Analista de Proyectos y Cotizaciones",
+      "empresa": "CALENDARIOS Y PASATIEMPOS LA CENTRAL",
+      "ubicacion": "Atitalaquia, Hidalgo",
+      "estado": "Hidalgo",
       "modalidad": "no remoto",
-      "sueldo": "$32,000 al mes",
+      "sueldo": "$10,000 – $15,000 al mes",
       "fecha_publicacion": "2026-12-01",
       "portal": "Portal del Empleo",
-      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21277705-ANALISTA-DE-PRECIOS-UNITARIOS",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21277566-ANALISTA-DE-PROYECTOS-Y-COTIZACIONES",
       "tambien_en": [],
-      "extracto": "En GCI buscamos un Analista de Precios Unitarios analítico, estratégico y orientado a resultados, que contribuya a la correcta evaluación económica de proyectos, garantizando presupuestos competitivos y financieramente viables. Este puesto es fundamental para la planeación y…",
-      "busquedas": [
-        "analista"
-      ]
-    },
-    {
-      "puesto": "Analista de Reclutamiento",
-      "empresa": "TECNO AVIV",
-      "ubicacion": "Ecatepec de Morelos, Estado de México",
-      "estado": "Estado de México",
-      "modalidad": "no remoto",
-      "sueldo": "$12,000 al mes",
-      "fecha_publicacion": "2026-12-01",
-      "portal": "Portal del Empleo",
-      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21278156-ANALISTA-DE-RECLUTAMIENTO",
-      "tambien_en": [],
-      "extracto": "Objetivo del puesto: Atraer, evaluar y seleccionar al talento idóneo para cubrir las vacantes de la organización de forma oportuna. Funciones: Planeación, evluación y selección. Conocimientos: Atraer, evaluar y seleccionar al talento idóneo para cubrir las vacantes de la…",
+      "extracto": "En Calendarios y pasatiempos “La Central” buscamos un Analista de Proyectos y Cotizaciones con visión estratégica y capacidad analítica, que garantice la correcta planeación, evaluación y seguimiento de proyectos, así como la elaboración precisa de cotizaciones para clientes y…",
       "busquedas": [
         "analista"
       ]
@@ -559,51 +543,19 @@
       ]
     },
     {
-      "puesto": "Auxiliar Contable",
-      "empresa": "HERI CONTADORES Y ASOCIADOS S.C.",
-      "ubicacion": "Azcapotzalco, Ciudad de México",
-      "estado": "Ciudad de México",
-      "modalidad": "no remoto",
-      "sueldo": "$12,000 – $14,000 al mes",
-      "fecha_publicacion": "2026-11-30",
-      "portal": "Portal del Empleo",
-      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21182104-AUXILIAR-CONTABLE",
-      "tambien_en": [],
-      "extracto": "Requisitos Educación: Licenciatura en contabilidad (pasante o recién egresado) Experiencia : 1 Año en Contabilidad General Sexo: Mujer Conocimientos : Aspel COI y Oficce ( Dominio de Excell ) Habilidad para trabajar en equipo y de manera independiente. Excelente organización y…",
-      "busquedas": [
-        "contable"
-      ]
-    },
-    {
       "puesto": "Auxiliar Administrativo",
-      "empresa": "LINEAS UNIDAS MEXICO ZUMPANGO TEZONTEPEC PROGRESO Y ANEXAS FLECHA ROJA, S.A. DE C.V.",
-      "ubicacion": "Tlahuelilpan, Hidalgo",
+      "empresa": "FR TERMINALES (PLANTA TULA)",
+      "ubicacion": "Tula de Allende, Hidalgo",
       "estado": "Hidalgo",
       "modalidad": "no remoto",
-      "sueldo": "$11,000 al mes",
+      "sueldo": "$12,500 al mes",
       "fecha_publicacion": "2026-12-01",
       "portal": "Portal del Empleo",
-      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21277092-AUXILIAR-ADMINISTRATIVO",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21277720-AUXILIAR-ADMINISTRATIVO",
       "tambien_en": [],
-      "extracto": "En LUSA, la eficiencia de nuestras operaciones en campo, planta y taller no solo depende de la labor técnica, sino también del control documental riguroso, la precisión en los registros y el soporte administrativo diario. Por ello, la posición de Auxiliar Administrativo…",
+      "extracto": "En FR TERMINALES, el puesto de Auxiliar Administrativo es una pieza fundamental para garantizar el correcto funcionamiento de los procesos internos de la organización. Su labor contribuye a mantener la eficiencia operativa, el control documental y la adecuada gestión de la…",
       "busquedas": [
         "auxiliar administrativo"
-      ]
-    },
-    {
-      "puesto": "Analista de Proyectos y Cotizaciones",
-      "empresa": "CALENDARIOS Y PASATIEMPOS LA CENTRAL",
-      "ubicacion": "Atitalaquia, Hidalgo",
-      "estado": "Hidalgo",
-      "modalidad": "no remoto",
-      "sueldo": "$10,000 – $15,000 al mes",
-      "fecha_publicacion": "2026-12-01",
-      "portal": "Portal del Empleo",
-      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21277566-ANALISTA-DE-PROYECTOS-Y-COTIZACIONES",
-      "tambien_en": [],
-      "extracto": "En Calendarios y pasatiempos “La Central” buscamos un Analista de Proyectos y Cotizaciones con visión estratégica y capacidad analítica, que garantice la correcta planeación, evaluación y seguimiento de proyectos, así como la elaboración precisa de cotizaciones para clientes y…",
-      "busquedas": [
-        "analista"
       ]
     },
     {
