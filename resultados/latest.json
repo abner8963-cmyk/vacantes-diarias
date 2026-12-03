@@ -1,68 +1,68 @@
 {
-  "fecha": "2026-12-02",
-  "generado": "2026-12-02T02:27:49-06:00",
+  "fecha": "2026-12-03",
+  "generado": "2026-12-03T00:21:56-06:00",
   "pais": "mx",
   "publicadas": "3days",
   "consultas": [
     {
       "consulta": "analista presupuestal",
-      "encontradas": 0,
+      "encontradas": 1,
       "en_zona_o_remotas": 0,
       "nuevas": 0
     },
     {
       "consulta": "analista financiero jr",
-      "encontradas": 3,
-      "en_zona_o_remotas": 3,
-      "nuevas": 3
-    },
-    {
-      "consulta": "auxiliar contable",
-      "encontradas": 10,
-      "en_zona_o_remotas": 10,
-      "nuevas": 10
-    },
-    {
-      "consulta": "analista contable jr",
-      "encontradas": 3,
-      "en_zona_o_remotas": 3,
-      "nuevas": 2
-    },
-    {
-      "consulta": "control presupuestal",
-      "encontradas": 1,
+      "encontradas": 0,
       "en_zona_o_remotas": 0,
       "nuevas": 0
     },
     {
+      "consulta": "auxiliar contable",
+      "encontradas": 10,
+      "en_zona_o_remotas": 8,
+      "nuevas": 8
+    },
+    {
+      "consulta": "analista contable jr",
+      "encontradas": 8,
+      "en_zona_o_remotas": 7,
+      "nuevas": 6
+    },
+    {
+      "consulta": "control presupuestal",
+      "encontradas": 4,
+      "en_zona_o_remotas": 3,
+      "nuevas": 3
+    },
+    {
       "consulta": "profesor finanzas economía",
-      "encontradas": 1,
+      "encontradas": 3,
       "en_zona_o_remotas": 1,
       "nuevas": 1
     },
     {
       "consulta": "analista de datos financieros",
-      "encontradas": 0,
-      "en_zona_o_remotas": 0,
-      "nuevas": 0
+      "encontradas": 3,
+      "en_zona_o_remotas": 3,
+      "nuevas": 3
     },
     {
       "consulta": "recién egresado finanzas",
-      "encontradas": 0,
+      "encontradas": 5,
       "en_zona_o_remotas": 0,
       "nuevas": 0
     },
     {
       "consulta": "docente matemáticas",
-      "encontradas": 5,
-      "en_zona_o_remotas": 0,
-      "nuevas": 0
+      "encontradas": 9,
+      "en_zona_o_remotas": 1,
+      "nuevas": 1
     }
   ],
   "portal_empleo": {
     "url": "https://www.empleo.gob.mx",
-    "consultado": "2026-12-02T02:27:49-06:00",
-    "publicadas_desde": "2026-11-29",
+    "consultado": "2026-12-03T00:21:56-06:00",
+    "publicadas_desde": "2026-11-30",
     "terminos": [
       "analista",
       "contable",
@@ -71,362 +71,531 @@
       "presupuesto",
       "auxiliar administrativo"
     ],
-    "peticiones": 14,
+    "peticiones": 18,
     "por_estado": [
       {
         "estado": "Ciudad de México",
-        "paginas": 3,
-        "revisadas": 150,
-        "recientes": 144,
-        "coinciden": 2
+        "paginas": 6,
+        "revisadas": 300,
+        "recientes": 262,
+        "coinciden": 11
       },
       {
         "estado": "Estado de México",
-        "paginas": 2,
-        "revisadas": 100,
-        "recientes": 83,
-        "coinciden": 2
+        "paginas": 3,
+        "revisadas": 150,
+        "recientes": 145,
+        "coinciden": 3
       },
       {
         "estado": "Hidalgo",
         "paginas": 6,
-        "revisadas": 284,
-        "recientes": 258,
+        "revisadas": 300,
+        "recientes": 289,
         "coinciden": 5
       },
       {
         "estado": "Tlaxcala",
         "paginas": 1,
         "revisadas": 50,
-        "recientes": 5,
+        "recientes": 10,
         "coinciden": 0
       },
       {
         "estado": "Puebla",
         "paginas": 1,
         "revisadas": 50,
-        "recientes": 16,
+        "recientes": 34,
         "coinciden": 0
       }
     ],
-    "nuevas": 8
+    "nuevas": 17
   },
   "errores": [],
-  "total": 24,
-  "sin_especificar": 16,
+  "total": 39,
+  "sin_especificar": 22,
   "por_portal": {
-    "Portal del Empleo": 8,
-    "Jobrapido.com": 7,
-    "Glassdoor": 5,
+    "Portal del Empleo": 17,
+    "Glassdoor": 7,
+    "Jobrapido.com": 5,
+    "LinkedIn": 4,
+    "Indeed": 3,
     "Recruit.net": 2,
-    "JobLeads": 1,
-    "LinkedIn": 1
+    "Computrabajo": 1
   },
-  "descartadas": 6,
+  "descartadas": 20,
   "descartadas_por_ubicacion": {
-    "Guanajuato, Gto.": 1,
-    "Juriquilla, Qro.": 1,
-    "León de los Aldama, Gto.": 1,
-    "Mazatlán, Sin.": 1,
-    "San Antonio de la Garza, Jal.": 1,
-    "Tonalá, Jal.": 1
+    "Monterrey, N.L.": 3,
+    "León de los Aldama, Gto.": 2,
+    "Zacatecas, Zac.": 2,
+    "Abasolo, Gto.": 1,
+    "Cdad. Apodaca, N.L.": 1,
+    "Cdad. Gral. Escobedo, N.L.": 1,
+    "Durango, Dgo.": 1,
+    "Fraccionamiento Loma Real, Jal.": 1,
+    "Gómez Palacio, Dgo.": 1,
+    "Ixtlán del Río, Nay.": 1,
+    "Lagos de Moreno, Jal.": 1,
+    "Monterrey, N.L. (y 1 ubicación más)": 1,
+    "San Nicolás de los Garza, N.L.": 1,
+    "Sauceda de la Borda, Zac.": 1,
+    "Torreón, Coah.": 1,
+    "Vicente Guerrero, Dgo.": 1
   },
   "descartadas_detalle": [
     {
-      "puesto": "Coordinador De Finanzas",
-      "empresa": "Gear Gt",
-      "ubicacion": "Guanajuato, Gto.",
-      "ciudad": "Guanajuato",
-      "estado": "Guanajuato",
+      "puesto": "Analista de Planeación Financiera",
+      "empresa": "WEST EAGLE INDUSTRIES",
+      "ubicacion": "Fraccionamiento Loma Real, Jal.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "SimplyHired"
+    },
+    {
+      "puesto": "Auxiliar contable (Recién egresado)",
+      "empresa": "NEXTCORE CONSULTING",
+      "ubicacion": "Zacatecas, Zac.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "SimplyHired"
+    },
+    {
+      "puesto": "Auxiliar contable | crecimiento profesional y capacitación",
+      "empresa": "GEELY LOMAS SLP",
+      "ubicacion": "Sauceda de la Borda, Zac.",
+      "ciudad": "Sauceda de la Borda",
+      "estado": "Zacatecas",
+      "pais": "MX",
+      "portal": "Jobijoba"
+    },
+    {
+      "puesto": "Analista de Datos ( Catálogos Maestros)",
+      "empresa": "Corporativo de Análisis Clínicos del Doctor Simi",
+      "ubicacion": "Zacatecas, Zac.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "SimplyHired"
+    },
+    {
+      "puesto": "Coordinador de Planeación Financiera y Control Presupuestal",
+      "empresa": "C&A MEXICO S DE RL",
+      "ubicacion": "Lagos de Moreno, Jal.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "BeBee"
+    },
+    {
+      "puesto": "Macroeconomía",
+      "empresa": "UVM",
+      "ubicacion": "San Nicolás de los Garza, N.L.",
+      "ciudad": "San Nicolás de los Garza",
+      "estado": "Nuevo León",
+      "pais": "MX",
+      "portal": "Trabaja En UVM"
+    },
+    {
+      "puesto": "Economía y finanzas internacionales",
+      "empresa": "UVM",
+      "ubicacion": "Monterrey, N.L.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "Trabaja En UVM"
+    },
+    {
+      "puesto": "Recién Egresado CP/Finanzas - Plan de Desarrollo Financiero",
+      "empresa": "Dana Incorporated",
+      "ubicacion": "Cdad. Gral. Escobedo, N.L.",
+      "ciudad": "Cdad. Gral. Escobedo",
+      "estado": "Nuevo León",
       "pais": "MX",
       "portal": "JobLeads"
     },
     {
-      "puesto": "DOCENTE DE MATEMÁTICAS – NIVEL PRIMARIA",
-      "empresa": "Colegio Carol Baur",
-      "ubicacion": "Juriquilla, Qro.",
+      "puesto": "Recién Egresado CP/Finanzas - Plan de Desarrollo Financiero",
+      "empresa": "Dana Incorporated",
+      "ubicacion": "Cdad. Apodaca, N.L.",
       "ciudad": null,
       "estado": null,
       "pais": null,
-      "portal": "Indeed"
+      "portal": "Recruit.net"
     },
     {
-      "puesto": "Profesor/A De Licenciatura — Matemáticas Aplicadas",
-      "empresa": "confidential",
-      "ubicacion": "San Antonio de la Garza, Jal.",
-      "ciudad": "San Antonio de la Garza",
-      "estado": "Jalisco",
-      "pais": "MX",
-      "portal": "Jooble"
-    },
-    {
-      "puesto": "Profesor/a de entrenamiento personal - Tonalá",
-      "empresa": "SuperProf",
-      "ubicacion": "Tonalá, Jal.",
-      "ciudad": "Tonalá",
-      "estado": "Jalisco",
-      "pais": "MX",
-      "portal": "Jooble"
-    },
-    {
-      "puesto": "Profesor/a de entrenamiento personal - Mazatlán",
-      "empresa": "SuperProf",
-      "ubicacion": "Mazatlán, Sin.",
-      "ciudad": null,
-      "estado": null,
-      "pais": null,
-      "portal": "Jooble"
-    },
-    {
-      "puesto": "Profesor/a de español para extranjeros - León",
-      "empresa": "SuperProf",
+      "puesto": "Recién Egresado - CP, Finanzas o Afin -FDP",
+      "empresa": "Dana Incorporated",
       "ubicacion": "León de los Aldama, Gto.",
       "ciudad": null,
       "estado": null,
       "pais": null,
+      "portal": "Recruit.net"
+    },
+    {
+      "puesto": "Auxiliar contable - recién egresado",
+      "empresa": "ISCompany",
+      "ubicacion": "León de los Aldama, Gto.",
+      "ciudad": "León de los Aldama",
+      "estado": "Guanajuato",
+      "pais": "MX",
+      "portal": "SimplyHired"
+    },
+    {
+      "puesto": "Finance Internship: Build Models, Analyze Markets",
+      "empresa": "TALENTO GP",
+      "ubicacion": "Monterrey, N.L.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "JobLeads"
+    },
+    {
+      "puesto": "Docente de Matemáticas",
+      "empresa": "Colegio Militarizado Nuevo México",
+      "ubicacion": "Durango, Dgo.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "Trabajos De Medio Tiempo En Durango Mexico"
+    },
+    {
+      "puesto": "Profesor de Matemáticas y Estadística para Negocios",
+      "empresa": "confidential",
+      "ubicacion": "Monterrey, N.L.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "Jooble"
+    },
+    {
+      "puesto": "Profesor/a de álgebra - Vicente Guerrero",
+      "empresa": "SuperProf",
+      "ubicacion": "Vicente Guerrero, Dgo.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "Jooble"
+    },
+    {
+      "puesto": "Profesor/a de álgebra - Torreón",
+      "empresa": "SuperProf",
+      "ubicacion": "Torreón, Coah.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "Jooble"
+    },
+    {
+      "puesto": "Matemáticas aplicadas a los materiales",
+      "empresa": "UVM",
+      "ubicacion": "Monterrey, N.L. (y 1 ubicación más)",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "Trabaja En UVM"
+    },
+    {
+      "puesto": "Profesor/a de técnicas de estudio - Ixtlán del Río",
+      "empresa": "SuperProf",
+      "ubicacion": "Ixtlán del Río, Nay.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "Adzuna"
+    },
+    {
+      "puesto": "Profesor/a de entrenamiento personal - Abasolo",
+      "empresa": "SuperProf",
+      "ubicacion": "Abasolo, Gto.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "Jooble"
+    },
+    {
+      "puesto": "Profesor/a de yoga - Gómez Palacio",
+      "empresa": "SuperProf",
+      "ubicacion": "Gómez Palacio, Dgo.",
+      "ciudad": "Gómez Palacio",
+      "estado": "Durango",
+      "pais": "MX",
       "portal": "Jooble"
     }
   ],
   "vacantes": [
     {
-      "puesto": "ANALISTA JR MESA ATENCION A USUARIOS",
-      "empresa": "Monex",
+      "puesto": "Auxiliar Contable Jr.",
+      "empresa": "Cascada Bienestar",
       "ubicacion": "sin especificar",
       "estado": "sin especificar",
       "modalidad": "no remoto",
       "sueldo": null,
-      "fecha_publicacion": "hace 2 días",
-      "portal": "Jobrapido.com",
-      "liga": "https://mx.jobrapido.com/jobpreview/8258082982875627520",
+      "fecha_publicacion": "hace 15 horas",
+      "portal": "Indeed",
+      "liga": "https://mx.indeed.com/viewjob?jk=df6558a3a58b72a1",
       "tambien_en": [],
-      "extracto": "ANALISTA JR MESA ATENCION A USUARIOS # ## ANALISTA JR MESA ATENCION A USUARIOS Solicitar : CIUDAD DE MEXICO : Full time : Publicado hace 3 días : R-3961 **En Grupo Financiero Monex creemos en el talento que transforma.** **Queremos conocerte e invitarte a unirte a un equipo…",
+      "extracto": "Auxiliar Contable Jr. | Suportika Ubicación: Roma Norte, Ciudad de México Sueldo: $12,000 mensuales Horario: Lunes a viernes, de 9:00 a 18:00 h Tipo de puesto: Tiempo completo Descripción de la vacante En Suportika, buscamos un(a) Auxiliar Contable Jr. con conocimientos…",
       "busquedas": [
-        "analista financiero jr"
+        "auxiliar contable"
       ]
     },
     {
-      "puesto": "Administrador financiero de obra",
-      "empresa": "CONSTRUCTORA GB",
+      "puesto": "Practicante de contabilidad - Medio tiempo",
+      "empresa": "Garantía Leasing",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 12 horas",
+      "portal": "LinkedIn",
+      "liga": "https://mx.linkedin.com/jobs/view/practicante-de-contabilidad-medio-tiempo-at-garant%C3%ADa-leasing-4496940949",
+      "tambien_en": [],
+      "extracto": "Practicante de Contabilidad – Garantía Leasing 📍 Ubicación: Otranto 3081 Providencia 4a. Secc, 44630 Guadalajara, Jal. 🕒 Horario: Medio tiempo / Flexible Sobre nosotros En Garantía Leasing nos especializamos en brindar soluciones de arrendamiento ágiles y estratégicas que…",
+      "busquedas": [
+        "auxiliar contable",
+        "analista contable jr"
+      ]
+    },
+    {
+      "puesto": "Auxiliar contable Jr",
+      "empresa": "aquila sa de cv",
       "ubicacion": "sin especificar",
       "estado": "sin especificar",
       "modalidad": "no remoto",
       "sueldo": null,
       "fecha_publicacion": "hace 2 días",
       "portal": "Glassdoor",
-      "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010340312098",
+      "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010341483391",
       "tambien_en": [],
-      "extracto": "Empresa en expansión dedicada a la construcción buscamos CONTROL / ADMINISTRADOR DE OBRA (hibrido) para trabajar en diversos proyectos llevando el control fisico y financiero del mismo segun los requerimientos. Requisitos • Experiencia mínima de 3 años • Experiencia en proyectos…",
+      "extracto": "Vacante: Auxiliar Contable Jr. (Giro Construcción) Descripción del puesto: Buscamos un Auxiliar Contable Jr. organizado y proactivo para integrarse a nuestro equipo administrativo. La persona seleccionada brindará soporte integral en las operaciones contables diarias, control de…",
       "busquedas": [
-        "analista financiero jr"
+        "auxiliar contable"
       ]
     },
     {
-      "puesto": "Contador Especialista en SAP HANNA",
-      "empresa": "SineRH-Cia",
+      "puesto": "Auxilian Contable / Experiencia en despacho",
+      "empresa": "Space.bar",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 2 días",
+      "portal": "Indeed",
+      "liga": "https://mx.indeed.com/viewjob?jk=8f8dc530a76b2155",
+      "tambien_en": [],
+      "extracto": "CGA CONTADORES, SC es un reconocido despacho contable con más de 31 años de experiencia en el mercado, que solicita auxiliar de contabilidad para la expansión de nuestra área de contabilidad. El despacho cuenta con una amplia cartera de clientes de diversos sectores e…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "AUXILIAR CONTABLE CUAJIMALPA (1AÑO EXPERIENCIA)",
+      "empresa": "MULTICLEANERS",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 1 día",
+      "portal": "Glassdoor",
+      "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010342845270",
+      "tambien_en": [],
+      "extracto": "COMUNICATE AL TEL: 55 1060 1002, 56 4778 6977 o 55 3019 0052. VACANTE – MULTICLEANERS CUAJIMALPA Lugar de trabajo: Priv, Cerrada Adolfo López Mateos 18, Cuajimalpa, Cuajimalpa de Morelos, 05000 Ciudad de México, CDMX Turno de lunes a viernes 9am a 6pm y sabados 9am 1pm Sueldo:…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "Contador Auxiliar",
+      "empresa": "Colegio Vermont",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 2 días",
+      "portal": "Indeed",
+      "liga": "https://mx.indeed.com/viewjob?jk=6cf098521dd0d767",
+      "tambien_en": [],
+      "extracto": "Importante institución educativa busca un Auxiliar Contable proactivo, organizado y con experiencia comprobable para apoyar el control financiero, registro de operaciones diarias y cumplimiento fiscal de nuestra institución. Funciones principales: • Registro y control puntual de…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "Auxiliar Contable | Control Y Optimización Financiera",
+      "empresa": "Mok",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 2 días",
+      "portal": "Jobrapido.com",
+      "liga": "https://mx.jobrapido.com/jobpreview/4165857659578220544",
+      "tambien_en": [],
+      "extracto": "MOK México, líder insurtech, busca un Auxiliar Contable presencial para apoyar la operación financiera en Lomas de Chapultepec, CDMX. Reportarás a la Gerencia de Finanzas y Personas y colaborarás en el control y registro de información contable.Tus responsabilidades incluyen…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "Auxiliar contable - City Express by Marriott San Jose Costa Rica",
+      "empresa": "OPERADORA DE HOTELES NORTE 19 S.A DE C.V",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 1 día",
+      "portal": "Computrabajo",
+      "liga": "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-contable-city-express-by-marriott-san-jose-costa-rica-en--BA89221F25DB7A9361373E686DCF3405",
+      "tambien_en": [],
+      "extracto": "Somos parte del equipo de Atracción de Talento de Norte 19 Operadora de Hoteles, y nos encanta saber que deseas unirte al equipo del Hotel City Express By Marriott San José Costa Rica. Te invitamos a vivir una gran experiencia laboral como Aux. Contable en nuestro hotel, donde…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "Especialista Contabilidad Electrónica",
+      "empresa": "Aeromexico",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 16 horas",
+      "portal": "LinkedIn",
+      "liga": "https://mx.linkedin.com/jobs/view/especialista-contabilidad-electr%C3%B3nica-at-aeromexico-4497672032",
+      "tambien_en": [],
+      "extracto": "¿Estás listo para despegar tu carrera en uno de los mejores lugares para trabajar? En Aeroméxico nos dedicamos a ofrecer la mejor experiencia de viaje a nuestros pasajeros. Esto es posible gracias a que contamos con el mejor talento de la industria. Buscamos que todos nuestros…",
+      "busquedas": [
+        "analista contable jr"
+      ]
+    },
+    {
+      "puesto": "Analista Contable | Giro Automotriz",
+      "empresa": "Grupo AUTOCOM",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 2 días",
+      "portal": "Glassdoor",
+      "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010341790410",
+      "tambien_en": [],
+      "extracto": "Analista Contable Sueldo: $18,000 MXN mensuales antes de impuestos En AUTOCOM estamos buscando talento para integrarse a nuestro equipo de Administración y Finanzas. Si eres una persona analítica, organizada y apasionada por el área contable, ¡esta oportunidad es para ti!…",
+      "busquedas": [
+        "analista contable jr"
+      ]
+    },
+    {
+      "puesto": "Accounting to Reporting Intern (Contabilidad)",
+      "empresa": "Epiroc",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 3 días",
+      "portal": "LinkedIn",
+      "liga": "https://mx.linkedin.com/jobs/view/accounting-to-reporting-intern-contabilidad-at-epiroc-4496214212?position=26&pageNum=0&refId=e%2Bww3O1gR9V%2FXi4gJsgPaQ%3D%3D&trackingId=bdnbRw%2FW%2FZcWy9GYiiPNLA%3D%3D",
+      "tambien_en": [],
+      "extracto": "Conoce Epiroc: Epiroc es una compañía multinacional con presencia en 150 países; que con tecnología innovadora, desarrolla y proporciona equipos seguros y de última generación, como maquinaria de perforación y herramientas de construcción para su uso en minería de superficie y…",
+      "busquedas": [
+        "analista contable jr"
+      ]
+    },
+    {
+      "puesto": "Analista de Finanzas (Cubre maternidad)",
+      "empresa": "Coca-Cola FEMSA (STAFF)",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 1 día",
+      "portal": "Glassdoor",
+      "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010342834824",
+      "tambien_en": [],
+      "extracto": "Analista STAFF (Posición cubre maternidad) Ubicación: Perif. David Gustavo Gtz. 88, Cuadrante II, Miguel Hidalgo 2a Secc, 86127 Villahermosa, Tab. Requisitos: Lic. Contabilidad, Economico-administrativas (Titulo indispensable) Experiencia Mínima 1 año en Procesos contables,…",
+      "busquedas": [
+        "analista contable jr"
+      ]
+    },
+    {
+      "puesto": "Analista fiscal Impuestos",
+      "empresa": "CODERE",
       "ubicacion": "sin especificar",
       "estado": "sin especificar",
       "modalidad": "no remoto",
       "sueldo": null,
       "fecha_publicacion": "hace 2 días",
       "portal": "LinkedIn",
-      "liga": "https://mx.linkedin.com/jobs/view/contador-especialista-en-sap-hanna-at-sinerh-cia-4496707850",
+      "liga": "https://mx.linkedin.com/jobs/view/analista-fiscal-impuestos-at-codere-4496628975",
       "tambien_en": [],
-      "extracto": "RECLUTAMIENTO EN ACCION CORPORATIVA S.A.S. DE C.V. busca Contador Especialista en SAP HANNA en Cerca De Plaza Concentro - Zapopan, Jalisco Importante empresa dedicada a la venta y distribución de dispositivos medicos y reactivos para laboratorios, solicita: Puesto: Contador -…",
+      "extracto": "Consideración importante La posición cuenta con una oferta económica previamente establecida, por lo que el salario publicado es fijo y no negociable. ¿Quiénes somos? Somos un grupo multinacional dedicado al entretenimiento y al ocio, líder en el sector del juego privado, con…",
       "busquedas": [
-        "analista financiero jr",
         "analista contable jr"
       ]
     },
     {
-      "puesto": "Auxiliar Contable (Temporal)",
-      "empresa": "GRUPO HERGOSA",
+      "puesto": "Analista Financiero Bilingüe",
+      "empresa": "Dingdan Corporativo S.A.P.I.",
       "ubicacion": "sin especificar",
       "estado": "sin especificar",
       "modalidad": "no remoto",
       "sueldo": null,
-      "fecha_publicacion": "hace 2 días",
+      "fecha_publicacion": "hace 1 día",
       "portal": "Glassdoor",
-      "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010339596072",
+      "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010342679605",
       "tambien_en": [],
-      "extracto": "Auxiliar Contable (Temporal) Buscamos un(a) Auxiliar Contable (Temporal) con alto sentido de urgencia, organización y enfoque al detalle para integrarse a nuestra área contable y financiera. En esta posición brindarás soporte operativo y fiscal clave en procesos de conciliación,…",
+      "extracto": "Analista Financiero Bilingüe Empresa: Dingdan Corporativo S.A.P.I. Ubicación: León, Guanajuato, México Tipo de empleo: Tiempo completo Modalidad: Presencial Descripción del puesto Dingdan Corporativo S.A.P.I. está en búsqueda de un Analista Financiero Bilingüe con experiencia en…",
       "busquedas": [
-        "auxiliar contable"
+        "analista contable jr"
       ]
     },
     {
-      "puesto": "Auxiliar contable / experiencia en CXC, facturación y contabilidad general",
-      "empresa": "GRUPO DE MULTIMEDIA MOVIBLE",
-      "ubicacion": "sin especificar",
-      "estado": "sin especificar",
-      "modalidad": "no remoto",
-      "sueldo": null,
-      "fecha_publicacion": "hace 2 días",
-      "portal": "Glassdoor",
-      "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010339839380",
-      "tambien_en": [],
-      "extracto": "Objetivo del puesto: Brindar soporte en la revisión y validación de la información financiera generada por el despacho contable externo, asegurando que los registros cuenten con el debido soporte documental, identificando inconsistencias y colaborando en la elaboración de…",
-      "busquedas": [
-        "auxiliar contable"
-      ]
-    },
-    {
-      "puesto": "Auxiliar Contable Bilingüe",
-      "empresa": "VELDERRAIN SAENZ Y ASOCIADOS",
-      "ubicacion": "sin especificar",
-      "estado": "sin especificar",
-      "modalidad": "no remoto",
-      "sueldo": null,
-      "fecha_publicacion": "hace 2 días",
-      "portal": "Glassdoor",
-      "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010339893328",
-      "tambien_en": [],
-      "extracto": "Descripción de la Empresa En Velderrain Sáenz y Asociados somos una firma mexicana de servicios profesionales con 20 años de experiencia, nos especializamos en contabilidad corporativa, auditoría, cumplimiento (compliance) y valuación, brindando soluciones estratégicas de alto…",
-      "busquedas": [
-        "auxiliar contable"
-      ]
-    },
-    {
-      "puesto": "Auxiliar Contable – Contabilidad Fiscal | Flexible Horario",
-      "empresa": "GIM DESARROLLOS",
+      "puesto": "Administrador Escolar Integral: Presupuesto y Auditoría",
+      "empresa": "Bbva Sa",
       "ubicacion": "sin especificar",
       "estado": "sin especificar",
       "modalidad": "no remoto",
       "sueldo": null,
       "fecha_publicacion": "hace 1 día",
       "portal": "Jobrapido.com",
-      "liga": "https://mx.jobrapido.com/jobpreview/5294385674089136128",
+      "liga": "https://mx.jobrapido.com/jobpreview/781347564027904000",
       "tambien_en": [],
-      "extracto": "GIM DESARROLLOS busca un Auxiliar Contable para realizar contabilidad fiscal de personas morales, cálculo y presentación de ISR e IVA, DIOT y estados financieros. El rol implica registro de pólizas, conciliaciones y atención de requerimientos SAT, con horario de lunes a viernes.…",
+      "extracto": "BBVA, una empresa global con más de 160 años de historia, busca un Administrador/a Escolar en Acolman para gestionar de forma integral los recursos financieros, materiales y operativos del plantel y garantizar atención de calidad a la comunidad educativa. Entre sus…",
       "busquedas": [
-        "auxiliar contable"
+        "control presupuestal"
       ]
     },
     {
-      "puesto": "Auxiliar Contable — Facturación, Auditoría Y Cuentas",
-      "empresa": "Fastact",
+      "puesto": "Residente de control documental y presupuestal - Álvaro Óbregon",
+      "empresa": "Smart Jobs",
       "ubicacion": "sin especificar",
       "estado": "sin especificar",
       "modalidad": "no remoto",
       "sueldo": null,
       "fecha_publicacion": "hace 1 día",
       "portal": "Jobrapido.com",
-      "liga": "https://mx.jobrapido.com/jobpreview/5992302878843207680",
+      "liga": "https://mx.jobrapido.com/jobpreview/9136362700660539392",
       "tambien_en": [],
-      "extracto": "Date Posted: Country: Mexico Location: MX-BCN-MEXICALI-238 ~ Blvd Venustiano Carranza #238 ~ BLDG 238, Desarrollo Industrial Colorado Position Role Type: Unspecified Must be authorized to work in the Mexico without the company's immigration sponsorship now or in the future. The…",
+      "extracto": "¡Únete a nuestro equipo como Control Documental y Presupuestal! Perfil deseado: Organizado, analítico y con alta atención al detalle para asegurar la correcta integración, trazabilidad y actualización de la documentación técnica y administrativa, así como el control presupuestal…",
       "busquedas": [
-        "auxiliar contable"
+        "control presupuestal"
       ]
     },
     {
-      "puesto": "Auxiliar Contable Cuentas Por Pagar - Tiempo Flexible",
-      "empresa": "Centro Médico De Toluca S.A De C.V",
+      "puesto": "Ingeniero de Costos y Presupuestos Sr. / Neodata e Instalaciones",
+      "empresa": "Nach",
       "ubicacion": "sin especificar",
       "estado": "sin especificar",
       "modalidad": "no remoto",
       "sueldo": null,
       "fecha_publicacion": "hace 2 días",
-      "portal": "JobLeads",
-      "liga": "https://www.jobleads.com/mx/job/auxiliar-contable-cuentas-por-pagar-tiempo-flexible--metepec--e2cb5aea561f4dac0f07c0c5348737fd9",
+      "portal": "Glassdoor",
+      "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010341772215",
       "tambien_en": [],
-      "extracto": "Centro Médico De Toluca S.A De C.V busca un Auxiliar Contable a tiempo parcial para apoyar al departamento de contabilidad. Se valorará la flexibilidad horaria y la disposición para aprendizaje práctico en un entorno profesional en Toluca. Se requieren conocimientos básicos de…",
+      "extracto": "¡En NACH buscamos un Ingeniero de Costos y Presupuestos Sr. para liderar el control financiero de nuestros proyectos! Si eres experto en Precios Unitarios (APU), generadores y estimaciones de obra e instalaciones, manejas Neodata al cien y sabes llevar el control con clientes,…",
       "busquedas": [
-        "auxiliar contable"
-      ]
-    },
-    {
-      "puesto": "Auxiliar Contable Presencial | Bonos + Vales de Despensa",
-      "empresa": "Etrusca Comercial",
-      "ubicacion": "sin especificar",
-      "estado": "sin especificar",
-      "modalidad": "no remoto",
-      "sueldo": null,
-      "fecha_publicacion": "hace 1 día",
-      "portal": "Jobrapido.com",
-      "liga": "https://mx.jobrapido.com/jobpreview/279768226500444160",
-      "tambien_en": [],
-      "extracto": "Etrusca Comercial, líder en insumos para bebidas, busca responsable de cuentas por cobrar para su operación en Chihuahua. Se requiere licenciatura en contabilidad y al menos 1 año de experiencia en cobranzas. La función incluye conciliaciones bancarias, registro de ingresos y…",
-      "busquedas": [
-        "auxiliar contable"
-      ]
-    },
-    {
-      "puesto": "Auxiliar Administrativo/ Contable",
-      "empresa": "Peregrina Autromotriz Lujo",
-      "ubicacion": "sin especificar",
-      "estado": "sin especificar",
-      "modalidad": "no remoto",
-      "sueldo": null,
-      "fecha_publicacion": "hace 2 días",
-      "portal": "Jobrapido.com",
-      "liga": "https://mx.jobrapido.com/jobpreview/2885553609724919808",
-      "tambien_en": [],
-      "extracto": "• *Vacante: Auxiliar Administrativo - Contable** Peregrina Angelópolis En **Peregrina Angelópolis** buscamos integrar a nuestro equipo a un(a) **Auxiliar Administrativo - Contable**, con enfoque en el orden, control y correcta gestión de la información financiera y…",
-      "busquedas": [
-        "auxiliar contable"
-      ]
-    },
-    {
-      "puesto": "Auxiliar Contable/ Experiencia En Registro De Pólizas Contables/ $15,000 Mensuales/ Lunes A Viernes",
-      "empresa": "Expertise",
-      "ubicacion": "sin especificar",
-      "estado": "sin especificar",
-      "modalidad": "no remoto",
-      "sueldo": null,
-      "fecha_publicacion": "hace 2 días",
-      "portal": "Jobrapido.com",
-      "liga": "https://mx.jobrapido.com/jobpreview/6841411728509501440",
-      "tambien_en": [],
-      "extracto": "Importante Grupo de empresas, especializada en diversos giros (combustibles e inmobiliario), se encuentra en búsqueda de: \\\"AUXILIAR CONTABLE\\\" Actividades: - Registro de pólizas contables (INDISPENSABLE) - Apoyo en conciliaciones bancarias - Validación y seguimiento de…",
-      "busquedas": [
-        "auxiliar contable"
-      ]
-    },
-    {
-      "puesto": "Asistente Administrativo Contable - Oficina en Tlalnepantla",
-      "empresa": "Amerka Sa De Cv",
-      "ubicacion": "sin especificar",
-      "estado": "sin especificar",
-      "modalidad": "no remoto",
-      "sueldo": null,
-      "fecha_publicacion": "hace 2 días",
-      "portal": "Recruit.net",
-      "liga": "https://www.recruit.net/job/asistente-administrativo-contable-oficina-en-jobs/7B94EFB567C44AF0",
-      "tambien_en": [],
-      "extracto": "Amerka Sa De Cv busca un Auxiliar Administrativo y de Oficina para apoyar la gestión administrativa y contable de la sucursal. Se trabajará en la recepción, archivo y coordinación de agendas, manteniendo una comunicación fluida con varios departamentos. Se requiere Bachillerato…",
-      "busquedas": [
-        "auxiliar contable"
-      ]
-    },
-    {
-      "puesto": "Analista Contable Junior - Contpaq, Erp & Cierre Mensual",
-      "empresa": "Unspecified",
-      "ubicacion": "sin especificar",
-      "estado": "sin especificar",
-      "modalidad": "no remoto",
-      "sueldo": null,
-      "fecha_publicacion": "hace 2 días",
-      "portal": "Jobrapido.com",
-      "liga": "https://mx.jobrapido.com/jobpreview/4124052303344828416",
-      "tambien_en": [],
-      "extracto": "Oferta confidencial está buscando un profesional en contabilidad para la administración de proveedores, registro de movimientos y conciliaciones. Reportará al equipo financiero y apoyará en cierres mensuales, buscando precisión en datos y cumplimiento de procesos contables.La…",
-      "busquedas": [
-        "analista contable jr"
-      ]
-    },
-    {
-      "puesto": "Contador Senior Remoto - Flexibilidad y Impacto",
-      "empresa": "Placements24",
-      "ubicacion": "sin especificar",
-      "estado": "sin especificar",
-      "modalidad": "remoto",
-      "sueldo": null,
-      "fecha_publicacion": "hace 2 días",
-      "portal": "Recruit.net",
-      "liga": "https://www.recruit.net/job/contador-remoto-flexibilidad-y-impacto-jobs/2F5908B906EFE9F6",
-      "tambien_en": [],
-      "extracto": "Placements24 busca un Contador Senior para incorporación remota, con base en Cancún. Será responsable de la gestión financiera integral, asegurando la precisión y el cumplimiento de las normativas vigentes. Esta posición ofrece flexibilidad y autonomía, permitiendo contribuir al…",
-      "busquedas": [
-        "analista contable jr"
+        "control presupuestal"
       ]
     },
     {
@@ -436,7 +605,7 @@
       "estado": "sin especificar",
       "modalidad": "no remoto",
       "sueldo": null,
-      "fecha_publicacion": "hace 1 día",
+      "fecha_publicacion": "hace 2 días",
       "portal": "Glassdoor",
       "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010341401925",
       "tambien_en": [],
@@ -446,17 +615,129 @@
       ]
     },
     {
+      "puesto": "Analista De Reportes Regulatorios -  Valores",
+      "empresa": "Actinver",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 2 días",
+      "portal": "Jobrapido.com",
+      "liga": "https://mx.jobrapido.com/jobpreview/36405346465480704",
+      "tambien_en": [],
+      "extracto": "Analista de Reportes Regulatorios / Valores | Grupo Financiero Actinver Buscamos Analista de Reportes Regulatorios / Valores para gestionar información financiera, validar datos y asegurar cumplimiento normativo en reportes del mercado de valores. Principales Tareas y…",
+      "busquedas": [
+        "analista de datos financieros"
+      ]
+    },
+    {
+      "puesto": "Evaluador Financiero De Proyectos Jr",
+      "empresa": "Recruitify",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 1 día",
+      "portal": "Recruit.net",
+      "liga": "https://www.recruit.net/job/evaluador-financiero-de-proyectos-jr-jobs/FCA87A8DD248A73F",
+      "tambien_en": [],
+      "extracto": "Descripción de la empresa Recruitifymex es una empresa de consultoría en recursos humanos especializada en atracción de talento, teambuilding y asesoría estratégica. Trabajamos con organizaciones pequeñas, medianas y grandes, adaptándonos a las particularidades de cada cliente.…",
+      "busquedas": [
+        "analista de datos financieros"
+      ]
+    },
+    {
+      "puesto": "Analista Senior de FP&A | Modelos Financieros e IA",
+      "empresa": "Avalon Executive Group, Inc.",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 2 días",
+      "portal": "Recruit.net",
+      "liga": "https://www.recruit.net/job/analista-de-fp-modelos-financieros-jobs/3086688B6202BA7A",
+      "tambien_en": [],
+      "extracto": "Avalon Executive Group, Inc. se presenta como un corporativo regiomontano con foco en soluciones innovadoras. Buscan un profesional de FP&A que convierta información contable y operativa en decisiones oportunas, liderando presupuesto, forecast y evaluación de inversiones. El rol…",
+      "busquedas": [
+        "analista de datos financieros"
+      ]
+    },
+    {
+      "puesto": "Docente De Ciencias (Física, Química, Biología)",
+      "empresa": "Innova Schools",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "hace 2 días",
+      "portal": "Jobrapido.com",
+      "liga": "https://mx.jobrapido.com/jobpreview/4183924834645835776",
+      "tambien_en": [],
+      "extracto": "Innova Schools es la institución educativa más grande de LATAM, ofrece una experiencia de aprendizaje transformadora respaldada por una metodología innovadora, que prioriza el desarrollo integral de nuestros estudiantes. En ella encontrarás un ambiente que fomenta tu crecimiento…",
+      "busquedas": [
+        "docente matemáticas"
+      ]
+    },
+    {
+      "puesto": "ANALISTA DE CUENTAS POR COBRAR",
+      "empresa": "CORREDOR TOREO ALAMEDA NARANJA S.A.P.I. DE C.V.",
+      "ubicacion": "Cuauhtémoc, Ciudad de México",
+      "estado": "Ciudad de México",
+      "modalidad": "no remoto",
+      "sueldo": "$12,179 al mes",
+      "fecha_publicacion": "2026-12-02",
+      "portal": "Portal del Empleo",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21279170-ANALISTA-DE-CUENTAS-POR-COBRAR",
+      "tambien_en": [],
+      "extracto": "FUNCIONES: Cumplimiento de procedimientos de cuentas por cobrar, Conciliación de ingresos; Facturación y depósitos bancarios. ZONA DE TRABAJO: Cuauhtémoc (Metro San Cosme)",
+      "busquedas": [
+        "analista"
+      ]
+    },
+    {
+      "puesto": "ANALISTA DE TESORERIA",
+      "empresa": "CORREDOR TOREO ALAMEDA NARANJA S.A.P.I. DE C.V.",
+      "ubicacion": "Cuauhtémoc, Ciudad de México",
+      "estado": "Ciudad de México",
+      "modalidad": "no remoto",
+      "sueldo": "$14,927 al mes",
+      "fecha_publicacion": "2026-12-02",
+      "portal": "Portal del Empleo",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21279201-ANALISTA-DE-TESORERIA",
+      "tambien_en": [],
+      "extracto": "FUNCIONES: Coordinación de depósitos bancarios; Control de pagos; Manejo de portales bancarios; Pago a proveedores; Conciliaciones bancarias ZONA DE TRABAJO: Cuauhtémoc (Metro San Cosme)",
+      "busquedas": [
+        "analista"
+      ]
+    },
+    {
       "puesto": "AUXILIAR ADMINISTRATIVO",
-      "empresa": "DAPSA",
+      "empresa": "ADDITIUS INTERNATIONAL SA DE CV",
       "ubicacion": "Coyoacán, Ciudad de México",
       "estado": "Ciudad de México",
       "modalidad": "no remoto",
-      "sueldo": "$10,000 al mes",
-      "fecha_publicacion": "2026-12-01",
+      "sueldo": "$12,000 al mes",
+      "fecha_publicacion": "2026-12-02",
       "portal": "Portal del Empleo",
-      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21220455-AUXILIAR-ADMINISTRATIVO",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21267293-AUXILIAR-ADMINISTRATIVO",
       "tambien_en": [],
-      "extracto": "CAPTURAR PEDIDOS TRATO CLIENTE MANEJAR EXCELL PC",
+      "extracto": "ADDITIUS INTERNATIONAL, empresa especializada en la comercialización de ingredientes farmacéuticos, solicita Auxiliar Administrativo para telemarketing y ventas, canales digitales, cobranza, atención a clientes, elaboración y envío de muestra, asistente personal de Dirección…",
+      "busquedas": [
+        "auxiliar administrativo"
+      ]
+    },
+    {
+      "puesto": "AUXILIAR ADMINISTRATIVO DE LOGISTICA",
+      "empresa": "AB SUSTENTABILIDAD AMBIENTAL",
+      "ubicacion": "Nezahualcóyotl, Estado de México",
+      "estado": "Estado de México",
+      "modalidad": "no remoto",
+      "sueldo": "$10,000 al mes",
+      "fecha_publicacion": "2026-12-02",
+      "portal": "Portal del Empleo",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21278279-AUXILIAR-ADMINISTRATIVO-DE-LOGISTICA",
+      "tambien_en": [],
+      "extracto": "AUXILIAR ADMINISTRATIVO DE LOGISTICA CON BACHILLERATO TERMINADO, EXPERIENCIA MINIMA DE 1 AÑO",
       "busquedas": [
         "auxiliar administrativo"
       ]
@@ -495,32 +776,32 @@
     },
     {
       "puesto": "Auxiliar Contable",
-      "empresa": "HERI CONTADORES Y ASOCIADOS S.C.",
-      "ubicacion": "Azcapotzalco, Ciudad de México",
+      "empresa": "GRUPO CONSTRUCTOR INDUSTRIAL OIL & GAS",
+      "ubicacion": "Miguel Hidalgo, Ciudad de México",
       "estado": "Ciudad de México",
       "modalidad": "no remoto",
-      "sueldo": "$12,000 – $14,000 al mes",
-      "fecha_publicacion": "2026-11-30",
+      "sueldo": "$16,000 al mes",
+      "fecha_publicacion": "2026-12-01",
       "portal": "Portal del Empleo",
-      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21182104-AUXILIAR-CONTABLE",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21277610-AUXILIAR-CONTABLE",
       "tambien_en": [],
-      "extracto": "Requisitos Educación: Licenciatura en contabilidad (pasante o recién egresado) Experiencia : 1 Año en Contabilidad General Sexo: Mujer Conocimientos : Aspel COI y Oficce ( Dominio de Excell ) Habilidad para trabajar en equipo y de manera independiente. Excelente organización y…",
+      "extracto": "En GCI buscamos un Auxiliar Contable organizado, responsable y con atención al detalle, que contribuya al correcto control y registro de las operaciones financieras de la empresa. Este puesto es fundamental para garantizar la confiabilidad de la información contable y respaldar…",
       "busquedas": [
         "contable"
       ]
     },
     {
-      "puesto": "Analista de Proyectos y Cotizaciones",
-      "empresa": "CALENDARIOS Y PASATIEMPOS LA CENTRAL",
-      "ubicacion": "Atitalaquia, Hidalgo",
-      "estado": "Hidalgo",
+      "puesto": "Analista de Precios Unitarios",
+      "empresa": "GRUPO CONSTRUCTOR INDUSTRIAL OIL & GAS",
+      "ubicacion": "Miguel Hidalgo, Ciudad de México",
+      "estado": "Ciudad de México",
       "modalidad": "no remoto",
-      "sueldo": "$10,000 – $15,000 al mes",
+      "sueldo": "$32,000 al mes",
       "fecha_publicacion": "2026-12-01",
       "portal": "Portal del Empleo",
-      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21277566-ANALISTA-DE-PROYECTOS-Y-COTIZACIONES",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21277705-ANALISTA-DE-PRECIOS-UNITARIOS",
       "tambien_en": [],
-      "extracto": "En Calendarios y pasatiempos “La Central” buscamos un Analista de Proyectos y Cotizaciones con visión estratégica y capacidad analítica, que garantice la correcta planeación, evaluación y seguimiento de proyectos, así como la elaboración precisa de cotizaciones para clientes y…",
+      "extracto": "En GCI buscamos un Analista de Precios Unitarios analítico, estratégico y orientado a resultados, que contribuya a la correcta evaluación económica de proyectos, garantizando presupuestos competitivos y financieramente viables. Este puesto es fundamental para la planeación y…",
       "busquedas": [
         "analista"
       ]
@@ -544,18 +825,98 @@
     },
     {
       "puesto": "Auxiliar Administrativo",
-      "empresa": "FR TERMINALES (PLANTA TULA)",
-      "ubicacion": "Tula de Allende, Hidalgo",
+      "empresa": "LINEAS UNIDAS MEXICO ZUMPANGO TEZONTEPEC PROGRESO Y ANEXAS FLECHA ROJA, S.A. DE C.V.",
+      "ubicacion": "Tlahuelilpan, Hidalgo",
       "estado": "Hidalgo",
       "modalidad": "no remoto",
-      "sueldo": "$12,500 al mes",
+      "sueldo": "$11,000 al mes",
       "fecha_publicacion": "2026-12-01",
       "portal": "Portal del Empleo",
-      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21277720-AUXILIAR-ADMINISTRATIVO",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21277092-AUXILIAR-ADMINISTRATIVO",
       "tambien_en": [],
-      "extracto": "En FR TERMINALES, el puesto de Auxiliar Administrativo es una pieza fundamental para garantizar el correcto funcionamiento de los procesos internos de la organización. Su labor contribuye a mantener la eficiencia operativa, el control documental y la adecuada gestión de la…",
+      "extracto": "En LUSA, la eficiencia de nuestras operaciones en campo, planta y taller no solo depende de la labor técnica, sino también del control documental riguroso, la precisión en los registros y el soporte administrativo diario. Por ello, la posición de Auxiliar Administrativo…",
       "busquedas": [
         "auxiliar administrativo"
+      ]
+    },
+    {
+      "puesto": "Personal de Contable",
+      "empresa": "Holiday Inn Santa Fe",
+      "ubicacion": "Álvaro Obregón, Ciudad de México",
+      "estado": "Ciudad de México",
+      "modalidad": "no remoto",
+      "sueldo": "$11,400 al mes",
+      "fecha_publicacion": "2026-12-01",
+      "portal": "Portal del Empleo",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21277349-PERSONAL-DE-CONTABLE",
+      "tambien_en": [],
+      "extracto": "Supervisar los procesos financieros diarios, coordinar cierres contables, apoyo en la toma de decisiones estratégicas mediante el análisis financiero. Garantizar la integridad, exactitud y oportuna información contable",
+      "busquedas": [
+        "contable"
+      ]
+    },
+    {
+      "puesto": "AUXILIAR ADMINISTRATIVO",
+      "empresa": "DAPSA",
+      "ubicacion": "Coyoacán, Ciudad de México",
+      "estado": "Ciudad de México",
+      "modalidad": "no remoto",
+      "sueldo": "$10,000 al mes",
+      "fecha_publicacion": "2026-12-01",
+      "portal": "Portal del Empleo",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21220455-AUXILIAR-ADMINISTRATIVO",
+      "tambien_en": [],
+      "extracto": "CAPTURAR PEDIDOS TRATO CLIENTE MANEJAR EXCELL PC",
+      "busquedas": [
+        "auxiliar administrativo"
+      ]
+    },
+    {
+      "puesto": "Analista de Cobranza Gubernamental- Giro Farmacéutico",
+      "empresa": "IGSA",
+      "ubicacion": "Cuajimalpa de Morelos, Ciudad de México",
+      "estado": "Ciudad de México",
+      "modalidad": "no remoto",
+      "sueldo": "$20,000 – $21,000 al mes",
+      "fecha_publicacion": "2026-11-30",
+      "portal": "Portal del Empleo",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21276350-ANALISTA-DE-COBRANZA-GUBERNAMENTAL--GIRO-FARMAC%C3%89UTICO",
+      "tambien_en": [],
+      "extracto": "Forma parte del equipo Pharmatycsa En Pharmatycsa contamos con más de 15 años de experiencia en la distribución, comercialización y dispensación de medicamentos, así como en el desarrollo de proyectos y servicios integrales en el sector salud. Nuestro crecimiento continuo nos…",
+      "busquedas": [
+        "analista"
+      ]
+    },
+    {
+      "puesto": "Analista de Proyectos y Cotizaciones",
+      "empresa": "CALENDARIOS Y PASATIEMPOS LA CENTRAL",
+      "ubicacion": "Atitalaquia, Hidalgo",
+      "estado": "Hidalgo",
+      "modalidad": "no remoto",
+      "sueldo": "$10,000 – $15,000 al mes",
+      "fecha_publicacion": "2026-12-01",
+      "portal": "Portal del Empleo",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21277566-ANALISTA-DE-PROYECTOS-Y-COTIZACIONES",
+      "tambien_en": [],
+      "extracto": "En Calendarios y pasatiempos “La Central” buscamos un Analista de Proyectos y Cotizaciones con visión estratégica y capacidad analítica, que garantice la correcta planeación, evaluación y seguimiento de proyectos, así como la elaboración precisa de cotizaciones para clientes y…",
+      "busquedas": [
+        "analista"
+      ]
+    },
+    {
+      "puesto": "Auxiliar Contable",
+      "empresa": "HERI CONTADORES Y ASOCIADOS S.C.",
+      "ubicacion": "Azcapotzalco, Ciudad de México",
+      "estado": "Ciudad de México",
+      "modalidad": "no remoto",
+      "sueldo": "$12,000 – $14,000 al mes",
+      "fecha_publicacion": "2026-11-30",
+      "portal": "Portal del Empleo",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21182104-AUXILIAR-CONTABLE",
+      "tambien_en": [],
+      "extracto": "Requisitos Educación: Licenciatura en contabilidad (pasante o recién egresado) Experiencia : 1 Año en Contabilidad General Sexo: Mujer Conocimientos : Aspel COI y Oficce ( Dominio de Excell ) Habilidad para trabajar en equipo y de manera independiente. Excelente organización y…",
+      "busquedas": [
+        "contable"
       ]
     },
     {
@@ -572,6 +933,22 @@
       "extracto": "En TRASMACO, la gestión contable es clave para mantener la solidez financiera y la transparencia en nuestras operaciones. El puesto de Auxiliar Contable es esencial porque asegura el orden en los registros, la precisión en los números y el cumplimiento de las obligaciones…",
       "busquedas": [
         "contable"
+      ]
+    },
+    {
+      "puesto": "Auxiliar Administrativo",
+      "empresa": "FR TERMINALES (PLANTA TULA)",
+      "ubicacion": "Tula de Allende, Hidalgo",
+      "estado": "Hidalgo",
+      "modalidad": "no remoto",
+      "sueldo": "$12,500 al mes",
+      "fecha_publicacion": "2026-12-01",
+      "portal": "Portal del Empleo",
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21277720-AUXILIAR-ADMINISTRATIVO",
+      "tambien_en": [],
+      "extracto": "En FR TERMINALES, el puesto de Auxiliar Administrativo es una pieza fundamental para garantizar el correcto funcionamiento de los procesos internos de la organización. Su labor contribuye a mantener la eficiencia operativa, el control documental y la adecuada gestión de la…",
+      "busquedas": [
+        "auxiliar administrativo"
       ]
     }
   ]
