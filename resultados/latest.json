@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-07",
-  "generado": "2026-12-07T18:09:04-06:00",
+  "generado": "2026-12-07T21:04:01-06:00",
   "pais": "mx",
   "publicadas": "3days",
   "consultas": [
@@ -61,7 +61,7 @@
   ],
   "portal_empleo": {
     "url": "https://www.empleo.gob.mx",
-    "consultado": "2026-12-07T18:09:04-06:00",
+    "consultado": "2026-12-07T21:04:01-06:00",
     "publicadas_desde": "2026-12-04",
     "terminos": [
       "analista",
@@ -71,13 +71,13 @@
       "presupuesto",
       "auxiliar administrativo"
     ],
-    "peticiones": 8,
+    "peticiones": 9,
     "por_estado": [
       {
         "estado": "Ciudad de México",
-        "paginas": 3,
-        "revisadas": 150,
-        "recientes": 148,
+        "paginas": 4,
+        "revisadas": 200,
+        "recientes": 150,
         "coinciden": 8
       },
       {
@@ -105,11 +105,11 @@
         "estado": "Puebla",
         "paginas": 1,
         "revisadas": 50,
-        "recientes": 15,
+        "recientes": 18,
         "coinciden": 1
       }
     ],
-    "nuevas": 11
+    "nuevas": 0
   },
   "errores": [],
   "total": 19,
