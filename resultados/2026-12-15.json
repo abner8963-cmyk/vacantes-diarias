@@ -1,0 +1,532 @@
+{
+  "fecha": "2026-12-15",
+  "generado": "2026-12-15T00:43:25-06:00",
+  "pais": "mx",
+  "publicadas": "3days",
+  "consultas": [
+    {
+      "consulta": "analista presupuestal",
+      "encontradas": 3,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "consulta": "analista financiero jr",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "consulta": "auxiliar contable",
+      "encontradas": 10,
+      "en_zona_o_remotas": 8,
+      "nuevas": 8
+    },
+    {
+      "consulta": "analista contable jr",
+      "encontradas": 2,
+      "en_zona_o_remotas": 1,
+      "nuevas": 1
+    },
+    {
+      "consulta": "control presupuestal",
+      "encontradas": 2,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "consulta": "profesor finanzas economía",
+      "encontradas": 1,
+      "en_zona_o_remotas": 1,
+      "nuevas": 1
+    },
+    {
+      "consulta": "analista de datos financieros",
+      "encontradas": 3,
+      "en_zona_o_remotas": 3,
+      "nuevas": 3
+    },
+    {
+      "consulta": "recién egresado finanzas",
+      "encontradas": 2,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "consulta": "docente matemáticas",
+      "encontradas": 10,
+      "en_zona_o_remotas": 1,
+      "nuevas": 1
+    }
+  ],
+  "portal_empleo": {
+    "url": "https://www.empleo.gob.mx",
+    "consultado": "2026-12-15T00:43:25-06:00",
+    "publicadas_desde": "2026-12-12",
+    "terminos": [
+      "analista",
+      "contable",
+      "contabilidad",
+      "finanzas",
+      "presupuesto",
+      "auxiliar administrativo"
+    ],
+    "peticiones": 6,
+    "por_estado": [
+      {
+        "estado": "Ciudad de México",
+        "paginas": 1,
+        "revisadas": 50,
+        "recientes": 4,
+        "coinciden": 0
+      },
+      {
+        "estado": "Estado de México",
+        "paginas": 1,
+        "revisadas": 50,
+        "recientes": 3,
+        "coinciden": 0
+      },
+      {
+        "estado": "Hidalgo",
+        "paginas": 1,
+        "revisadas": 50,
+        "recientes": 3,
+        "coinciden": 0
+      },
+      {
+        "estado": "Tlaxcala",
+        "paginas": 1,
+        "revisadas": 50,
+        "recientes": 0,
+        "coinciden": 0
+      },
+      {
+        "estado": "Puebla",
+        "paginas": 1,
+        "revisadas": 50,
+        "recientes": 2,
+        "coinciden": 0
+      }
+    ],
+    "nuevas": 0
+  },
+  "errores": [],
+  "total": 14,
+  "sin_especificar": 14,
+  "por_portal": {
+    "Jobrapido.com": 4,
+    "Glassdoor": 3,
+    "Indeed": 2,
+    "Recruit.net": 2,
+    "Jooble": 1,
+    "LinkedIn": 1,
+    "SimplyHired": 1
+  },
+  "descartadas": 18,
+  "descartadas_por_ubicacion": {
+    "Monterrey, N.L.": 3,
+    "Nuevo León": 2,
+    "Zacatecas, Zac.": 2,
+    "Zapopan, Jal.": 2,
+    "Cdad. Victoria, Tamps.": 1,
+    "Coahuila de Zaragoza": 1,
+    "Fresnillo, Zac.": 1,
+    "Guanajuato": 1,
+    "Irapuato, Gto.": 1,
+    "Jalisco": 1,
+    "Lerdo, Dgo.": 1,
+    "León de los Aldama, Gto.": 1,
+    "Los Negritos": 1
+  },
+  "descartadas_detalle": [
+    {
+      "puesto": "Analista de Costos y Presupuestos de Obra",
+      "empresa": "Skylink Construcción y Servicios S.A. de C.V.",
+      "ubicacion": "Los Negritos",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "SimplyHired"
+    },
+    {
+      "puesto": "Analista de Control Presupuestal - Planificación y Finanzas",
+      "empresa": "Talisis",
+      "ubicacion": "Monterrey, N.L.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "JobLeads"
+    },
+    {
+      "puesto": "Analista Administrativo De Mantenimiento: Gestión Presupuestal",
+      "empresa": "Oxxo",
+      "ubicacion": "Guanajuato",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "BeBee"
+    },
+    {
+      "puesto": "Auxiliar Contable Senior",
+      "empresa": "VELDERRAIN SAENZ Y ASOCIADOS",
+      "ubicacion": "Zacatecas, Zac.",
+      "ciudad": "Zacatecas",
+      "estado": "Zacatecas",
+      "pais": "MX",
+      "portal": "Indeed"
+    },
+    {
+      "puesto": "CONTADOR ADMINISTRATIVO",
+      "empresa": "KIA FRESNILLO",
+      "ubicacion": "Fresnillo, Zac.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "Indeed"
+    },
+    {
+      "puesto": "Analista Jr de Costos",
+      "empresa": "Fundación Rafael Dondé I.A.P",
+      "ubicacion": "Zacatecas, Zac.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "SimplyHired"
+    },
+    {
+      "puesto": "Líder Nacional de Finanzas, Crédito y Cobranza",
+      "empresa": "Empresa confidencial",
+      "ubicacion": "Monterrey, N.L.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "JobLeads"
+    },
+    {
+      "puesto": "Asesor Cambiario (Recién Egresado)",
+      "empresa": "Banco Base, S.A., Institución De Banca Múltiple",
+      "ubicacion": "León de los Aldama, Gto.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "JobLeads"
+    },
+    {
+      "puesto": "Auxiliar Contable Administrativa",
+      "empresa": "Nòhau Capital Humano",
+      "ubicacion": "Zapopan, Jal.",
+      "ciudad": "Zapopan",
+      "estado": "Jalisco",
+      "pais": "MX",
+      "portal": "JobLeads"
+    },
+    {
+      "puesto": "Docente de Matemáticas – Nivel Secundaria (Tiempo Completo)",
+      "empresa": "Instituto Excelsior de Monterrey",
+      "ubicacion": "Nuevo León",
+      "ciudad": null,
+      "estado": "Nuevo León",
+      "pais": "MX",
+      "portal": "SimplyHired"
+    },
+    {
+      "puesto": "Docente de matemáticas",
+      "empresa": "Corporativo DRAC",
+      "ubicacion": "Jalisco",
+      "ciudad": "Guadalajara",
+      "estado": "Jalisco",
+      "pais": "MX",
+      "portal": "SimplyHired"
+    },
+    {
+      "puesto": "Profesor/A De Matemáticas Y Estadística Para Negocios (Nuevo León)",
+      "empresa": "Universidad De Monterrey",
+      "ubicacion": "Nuevo León",
+      "ciudad": null,
+      "estado": "Nuevo León",
+      "pais": "MX",
+      "portal": "Jobijoba"
+    },
+    {
+      "puesto": "Docente De Ciencias Y Matematicas",
+      "empresa": "It Campus Capital Norte",
+      "ubicacion": "Zapopan, Jal.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "Jobrapido.com"
+    },
+    {
+      "puesto": "Profesor/a de álgebra - Ciudad Victoria",
+      "empresa": "Superprof",
+      "ubicacion": "Cdad. Victoria, Tamps.",
+      "ciudad": "Cdad. Victoria",
+      "estado": "Tamaulipas",
+      "pais": "MX",
+      "portal": "Jooble"
+    },
+    {
+      "puesto": "Profesor/a de apoyo escolar - Lerdo",
+      "empresa": "Superprof",
+      "ubicacion": "Lerdo, Dgo.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "Jooble"
+    },
+    {
+      "puesto": "Docente de Matemáticas en Bachillerato Turno Matutino",
+      "empresa": "UVM",
+      "ubicacion": "Monterrey, N.L.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "LifeworQ"
+    },
+    {
+      "puesto": "Profesor/a de apoyo escolar - Irapuato",
+      "empresa": "Superprof",
+      "ubicacion": "Irapuato, Gto.",
+      "ciudad": "Irapuato",
+      "estado": "Guanajuato",
+      "pais": "MX",
+      "portal": "Jooble"
+    },
+    {
+      "puesto": "Profesor/a de guitarra - San Buenaventura",
+      "empresa": "Superprof",
+      "ubicacion": "Coahuila de Zaragoza",
+      "ciudad": null,
+      "estado": "Coahuila de Zaragoza",
+      "pais": "MX",
+      "portal": "Adzuna"
+    }
+  ],
+  "vacantes": [
+    {
+      "puesto": "Auxiliar Contable Bilingüe",
+      "empresa": "VELDERRAIN SAENZ Y ASOCIADOS",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-11",
+      "portal": "Indeed",
+      "liga": "https://mx.indeed.com/viewjob?jk=ee2de3e750cf8a0b",
+      "tambien_en": [],
+      "extracto": "En Velderrain Sáenz y Asociados somos una firma mexicana de servicios profesionales con 20 años de experiencia, nos especializamos en contabilidad corporativa, auditoría, cumplimiento (compliance) y valuación, brindando soluciones estratégicas de alto nivel a empresas nacionales…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "Auxiliar administrativo-contable",
+      "empresa": "NebulaLive",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-14",
+      "portal": "SimplyHired",
+      "liga": "https://www.simplyhired.mx/job/Z8kchF3p6ACN4FN36ExSIIvc2SngImayTgIHuqED7fkMYvT6HhtQuQ",
+      "tambien_en": [],
+      "extracto": "NebulaLive, agencia de transmisiones en vivo, busca una persona organizada y atenta al detalle para llevar el control diario de asistencia, gastos y reembolsos. Responsabilidades • Revisar las entradas y salidas del personal, calcular las horas trabajadas y aclarar registros…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "AUXILIAR CONTABLE (CONTROL DE INVENTARIOS)",
+      "empresa": "Cobalto Cancelería S.A. de C.V.",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-13",
+      "portal": "Glassdoor",
+      "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010353821497",
+      "tambien_en": [],
+      "extracto": "Importante empresa solicita AUXILIAR DE CONTABLE (CONTROL DE INVENTARIOS) Escolaridad; CP, Licenciatura en administración, o Técnico contable, técnico en administración Experiencia mínima de 2 años en control de inventarios de forma administrativa, ingreso de facturas SAE,…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "Asistente Administrativo y Contable",
+      "empresa": "Yo recluto mx",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-14",
+      "portal": "Indeed",
+      "liga": "https://mx.indeed.com/viewjob?jk=0d808b9105df87f5",
+      "tambien_en": [],
+      "extracto": "Estamos en búsqueda de un Asistente Administrativo con iniciativa, excelente organización y atención al detalle para encargarse del control administrativo, compras y reportes de la sucursal. Objetivo del puesto: Asegurar el correcto flujo operativo y financiero mediante el…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "Auxiliar Administrativo-Contable | CFDI y Conciliaciones",
+      "empresa": "Dulces El Descuento",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-13",
+      "portal": "Jobrapido.com",
+      "liga": "https://mx.jobrapido.com/jobpreview/7104136097776533504",
+      "tambien_en": [],
+      "extracto": "Dulces El Descuento busca un Auxiliar Administrativo-Contable para realizar la facturación diaria de las ventas de sus sucursales, validar datos fiscales de clientes y mantener actualizado el control de CFDI. La persona también atenderá tickets pendientes y gestionará…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "Auxiliar Contable Cuentas Por Pagar Temporal",
+      "empresa": "Instrumentos Y Productos Industriales Sa De Cv",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-12",
+      "portal": "Jobrapido.com",
+      "liga": "https://mx.jobrapido.com/jobpreview/934138637581287424",
+      "tambien_en": [],
+      "extracto": "• *REQUISITOS**: - Cuentas Por Pagar (Revisión y Programación de pagos de facturas, conciliaciones y reportes). - Escolaridad: Licenciatura concluida. Contabilidad o Afin - Procesar los pagos salientes de acuerdo con las políticas y procedimientos financieros - Realizar las…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "Auxiliar contable",
+      "empresa": "ALKA MANUFACTURER",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-12",
+      "portal": "Jobrapido.com",
+      "liga": "https://mx.jobrapido.com/jobpreview/2481637069684736000",
+      "tambien_en": [],
+      "extracto": "REALIZAR LA REVISIÓN DE FACTURAS A PROVEEDORES (REQUISITOS FISCALES, REQUISITOS INTERNOS) PAGOS DE CONTADO , CRÉDITO Y FIJOS. REGISTRO DE CUENTA POR PAGAR EN ERP. MANTENER AL DÍA LOS REPORTES DE ANTIGÜEDAD DE CUENTAS POR PAGAR. ACLARACIONES Y CONCILIAICIONES DE SALDOS CON…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "Practicas Profesionales Contabilidad",
+      "empresa": "HH TRANSPORTES",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-13",
+      "portal": "Glassdoor",
+      "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010354042119",
+      "tambien_en": [],
+      "extracto": "¿Buscas realizar tus prácticas/residencias profesionales o simplemente adquirir experiencia a la par que estudias?... ¡este es tu momento! PROGRAMA TALENTO JOVEN - QRO Duración del Programa: 6 meses (Febrero - Agosto 2027). Horario: Tiempo Completo (6 hrs. diarias) Ubicación:…",
+      "busquedas": [
+        "auxiliar contable"
+      ]
+    },
+    {
+      "puesto": "Analista Administrativo Contable",
+      "empresa": "Just Solutions México",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-14",
+      "portal": "LinkedIn",
+      "liga": "https://mx.linkedin.com/jobs/view/analista-administrativo-contable-at-just-solutions-m%C3%A9xico-4501246625",
+      "tambien_en": [],
+      "extracto": "Empresa dedicada a la organización y producción de eventos corporativos busca integrar a su equipo una persona organizada, proactiva, analítica y con facilidad de aprendizaje. Habilidades: Organización, iniciativa, capacidad de análisis, atención al detalle y seguimiento de…",
+      "busquedas": [
+        "analista contable jr"
+      ]
+    },
+    {
+      "puesto": "Profesor/a de Contabilidad y Economía — Inspira Aprendizaje",
+      "empresa": "Universidad Autónoma de Guadalajara",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-13",
+      "portal": "Jooble",
+      "liga": "https://mx.jooble.org/jdp/7496655909163647403",
+      "tambien_en": [],
+      "extracto": "La Universidad Autónoma de Guadalajara busca impartir clases en el área de Ciencias Económicas y Contables, promoviendo el aprendizaje significativo y el desarrollo de competencias profesionales para sus estudiantes. Se requieren maestría y, de ser posible, doctorado, con…",
+      "busquedas": [
+        "profesor finanzas economía"
+      ]
+    },
+    {
+      "puesto": "Analista Sr. De Bi",
+      "empresa": "Maxi",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-14",
+      "portal": "Recruit.net",
+      "liga": "https://www.recruit.net/job/analista-de-bi-jobs/3CCD58B91F394BB3",
+      "tambien_en": [],
+      "extracto": "Misión: Transformar datos operativos, financieros y de cobranza en información confiable, accionable y oportuna para la toma de decisiones. La posición será responsable de diseñar y evolucionar modelos analíticos, tableros ejecutivos, análisis de cartera y proyecciones de…",
+      "busquedas": [
+        "analista de datos financieros"
+      ]
+    },
+    {
+      "puesto": "Evaluador Financiero De Proyectos Jr",
+      "empresa": "Recruitify",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-13",
+      "portal": "Recruit.net",
+      "liga": "https://www.recruit.net/job/evaluador-financiero-de-proyectos-jr-jobs/FCA87A8DD248A73F",
+      "tambien_en": [],
+      "extracto": "Descripción de la empresa Recruitifymex es una empresa de consultoría en recursos humanos especializada en atracción de talento, teambuilding y asesoría estratégica. Trabajamos con organizaciones pequeñas, medianas y grandes, adaptándonos a las particularidades de cada cliente.…",
+      "busquedas": [
+        "analista de datos financieros"
+      ]
+    },
+    {
+      "puesto": "ANALISTA DE ALTAS DEPOSITOS Y RETIROS",
+      "empresa": "Grupo BMV",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-12",
+      "portal": "Glassdoor",
+      "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010325249505",
+      "tambien_en": [],
+      "extracto": "Fecha: 11 dic 2026 Ubicación: Alvaro Obregón, Ciudad de México, México , 06500 Empresa: Corporativo Mexicano del Mercado de Valores Se parte de una de las empresas más emblemáticas de México. Estamos comprometidos con el desarrollo y crecimiento de nuestros colaboradores.…",
+      "busquedas": [
+        "analista de datos financieros"
+      ]
+    },
+    {
+      "puesto": "Docente De Preparatoria De Matemáticas",
+      "empresa": "Universidad Tecnológica De México S.C",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-12",
+      "portal": "Jobrapido.com",
+      "liga": "https://mx.jobrapido.com/jobpreview/4326928055688757248",
+      "tambien_en": [],
+      "extracto": "¡Forma parte del futuro! Únete a un gran equipo de profesionistas, que se encuentran formando el futuro de nuestro país. Súmate como profesor de Preparatoria. ¡súmate a la UNITEC ¡ Buscamos formar profesionales apasionados, con ética y con el gen de transformar a nuestros…",
+      "busquedas": [
+        "docente matemáticas"
+      ]
+    }
+  ]
+}
