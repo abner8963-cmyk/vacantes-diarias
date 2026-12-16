@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-15",
-  "generado": "2026-12-15T00:43:25-06:00",
+  "generado": "2026-12-15T22:10:45-06:00",
   "pais": "mx",
   "publicadas": "3days",
   "consultas": [
@@ -61,7 +61,7 @@
   ],
   "portal_empleo": {
     "url": "https://www.empleo.gob.mx",
-    "consultado": "2026-12-15T00:43:25-06:00",
+    "consultado": "2026-12-15T22:10:45-06:00",
     "publicadas_desde": "2026-12-12",
     "terminos": [
       "analista",
