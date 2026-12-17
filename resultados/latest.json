@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-16",
-  "generado": "2026-12-16T21:56:33-06:00",
+  "generado": "2026-12-16T23:28:56-06:00",
   "pais": "mx",
   "publicadas": "3days",
   "consultas": [
@@ -8,58 +8,123 @@
       "consulta": "analista presupuestal",
       "encontradas": 4,
       "en_zona_o_remotas": 0,
-      "nuevas": 0
+      "nuevas": 0,
+      "fuente": "JSearch"
     },
     {
       "consulta": "analista financiero jr",
       "encontradas": 10,
       "en_zona_o_remotas": 8,
-      "nuevas": 8
+      "nuevas": 8,
+      "fuente": "JSearch"
     },
     {
       "consulta": "auxiliar contable",
       "encontradas": 10,
       "en_zona_o_remotas": 7,
-      "nuevas": 7
+      "nuevas": 7,
+      "fuente": "JSearch"
     },
     {
       "consulta": "analista contable jr",
       "encontradas": 10,
       "en_zona_o_remotas": 9,
-      "nuevas": 7
+      "nuevas": 7,
+      "fuente": "JSearch"
     },
     {
       "consulta": "control presupuestal",
       "encontradas": 8,
       "en_zona_o_remotas": 1,
-      "nuevas": 1
+      "nuevas": 1,
+      "fuente": "JSearch"
     },
     {
       "consulta": "profesor finanzas economía",
       "encontradas": 7,
       "en_zona_o_remotas": 2,
-      "nuevas": 2
+      "nuevas": 2,
+      "fuente": "JSearch"
     },
     {
       "consulta": "analista de datos financieros",
       "encontradas": 4,
       "en_zona_o_remotas": 4,
-      "nuevas": 2
+      "nuevas": 2,
+      "fuente": "JSearch"
     },
     {
       "consulta": "recién egresado finanzas",
       "encontradas": 3,
       "en_zona_o_remotas": 1,
-      "nuevas": 1
+      "nuevas": 1,
+      "fuente": "JSearch"
     },
     {
       "consulta": "docente matemáticas",
-      "error": "HTTP 429: se agotó el límite de la API. {\"status\":\"ERROR\",\"request_id\":\"5ba35596-20c0-427a-8a4f-8452311522cd\",\"error\":{\"message\":\"Too Many Requests\",\"code\":429}}"
+      "error": "HTTP 429: se agotó el límite de la API. {\"status\":\"ERROR\",\"request_id\":\"5ba35596-20c0-427a-8a4f-8452311522cd\",\"error\":{\"message\":\"Too Many Requests\",\"code\":429}}",
+      "fuente": "JSearch"
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "analista presupuestal",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "analista financiero jr",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "auxiliar contable",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "analista contable jr",
+      "encontradas": 10,
+      "en_zona_o_remotas": 3,
+      "nuevas": 2
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "control presupuestal",
+      "encontradas": 10,
+      "en_zona_o_remotas": 1,
+      "nuevas": 1
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "profesor finanzas economía",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "analista de datos financieros",
+      "encontradas": 10,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "docente matemáticas",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
     }
   ],
   "portal_empleo": {
     "url": "https://www.empleo.gob.mx",
-    "consultado": "2026-12-16T21:56:33-06:00",
+    "consultado": "2026-12-16T23:28:56-06:00",
     "publicadas_desde": "2026-12-13",
     "terminos": [
       "analista",
@@ -107,24 +172,43 @@
         "coinciden": 2
       }
     ],
-    "nuevas": 1
+    "nuevas": 0
   },
   "errores": [],
-  "total": 35,
-  "sin_especificar": 27,
+  "total": 38,
+  "sin_especificar": 29,
   "por_portal": {
     "JobLeads": 7,
     "Portal del Empleo": 7,
     "Glassdoor": 5,
     "Recruit.net": 4,
     "LinkedIn": 3,
+    "SimplyHired": 3,
+    "BeBee": 2,
     "Jobrapido.com": 2,
     "Jooble": 2,
-    "SimplyHired": 2,
     "Trabajo.org": 2,
-    "BeBee": 1
+    "Computrabajo": 1
   },
-  "descartadas": 22,
+  "por_fuente": {
+    "JSearch": {
+      "encontradas": 0,
+      "aceptadas": 0,
+      "total_dia": 28
+    },
+    "SerpApi": {
+      "encontradas": 30,
+      "aceptadas": 4,
+      "total_dia": 4
+    },
+    "Portal del Empleo": {
+      "encontradas": 500,
+      "aceptadas": 7,
+      "total_dia": 7
+    },
+    "compartidas_jsearch_serpapi": 1
+  },
+  "descartadas": 27,
   "descartadas_por_ubicacion": {
     "León de los Aldama, Gto.": 3,
     "San Luis Potosí, S.L.P.": 3,
@@ -134,12 +218,17 @@
     "Aguascalientes, Ags.": 1,
     "Apaseo el Grande, Gto.": 1,
     "Fresnillo, Zac.": 1,
+    "Guadalajara, Jal.": 1,
     "Guanajuato": 1,
     "Jalisco": 1,
     "Juriquilla, Qro.": 1,
+    "Lagos de Moreno, Jal.": 1,
     "Los Negritos": 1,
     "San Francisco del Refugio, Jal.": 1,
-    "Silao de la Victoria, Gto.": 1
+    "San Pedro Tlaquepaque, Jal.": 1,
+    "Silao de la Victoria, Gto.": 1,
+    "Tlajomulco de Zúñiga, Jal.": 1,
+    "Zapopan, Jal.": 1
   },
   "descartadas_detalle": [
     {
@@ -339,6 +428,51 @@
       "estado": null,
       "pais": null,
       "portal": "JobLeads"
+    },
+    {
+      "puesto": "Jefe de control presupuestal",
+      "empresa": "FLEXIBLES IMPRESOS Y LAMINADOS PARA LA INDUSTRIA",
+      "ubicacion": "San Pedro Tlaquepaque, Jal.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "OCC"
+    },
+    {
+      "puesto": "ANALISTA DE CONTROL PRESUPUESTAL Y DE OBRA GDL",
+      "empresa": "MOVILIZACION DE TALENTO",
+      "ubicacion": "Guadalajara, Jal.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "BeBee"
+    },
+    {
+      "puesto": "Jefe de control presupuestal",
+      "empresa": "Consorcio ARA",
+      "ubicacion": "Tlajomulco de Zúñiga, Jal.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "BeBee"
+    },
+    {
+      "puesto": "Analista junior de datos. Zapopan",
+      "empresa": "EVC Consultores",
+      "ubicacion": "Zapopan, Jal.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "OCC"
+    },
+    {
+      "puesto": "Analista de Datos | Modelos Financieros y KPI",
+      "empresa": "Wolf Recruiter Company",
+      "ubicacion": "Lagos de Moreno, Jal.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "BeBee"
     }
   ],
   "vacantes": [
@@ -357,6 +491,9 @@
       "busquedas": [
         "analista financiero jr",
         "analista contable jr"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -373,6 +510,9 @@
       "extracto": "Title: Analista Jr. de Crédito y Cobranza City: Mexico City Date: 12/8/26 Description Join BIC World, a community of brands dedicated to creating ingeniously simple and joyful products that have been part of hearts and homes for over 80 years. We are committed to growing our…",
       "busquedas": [
         "analista financiero jr"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -389,6 +529,9 @@
       "extracto": "📍 Ubicación: Av. Insurgentes, México (Presencial) 🕘 Horario: Lunes a viernes, 9:00 a.m. – 6:00 p.m. 💰 Salario base: $13,415.60 MXN 🔹 ¿Qué harás? Buscamos un Analista Administrativo Jr. para apoyar la validación y conciliación manual de cuentas internas de un banco. Serás…",
       "busquedas": [
         "analista financiero jr"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -405,6 +548,9 @@
       "extracto": "APERH, una consultora financiera internacional, busca un Contador Público Certificado (CPC) para unirse a su equipo de forma totalmente remota. Gestionarás la contabilidad general, cierres y declaraciones fiscales para una base global de clientes, con enfoque en cumplimiento…",
       "busquedas": [
         "analista financiero jr"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -421,6 +567,9 @@
       "extracto": "¿Quiénes somos? Avla es una empresa líder en el sector de Fianzas, Seguro de Crédito y Seguro de Daños, con una sólida trayectoria en el mercado. Valoramos el talento y la dedicación de nuestro equipo, brindando un ambiente de trabajo colaborativo y oportunidades de crecimiento…",
       "busquedas": [
         "analista financiero jr"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -437,6 +586,9 @@
       "extracto": "The KYC Operations Analyst 2 is an intermediate-level position responsible for Anti-Money Laundering (AML) monitoring, governance, oversight and regulatory reporting activities in coordination with the Compliance and Control team. The overall objective of this role is to develop…",
       "busquedas": [
         "analista financiero jr"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -453,6 +605,9 @@
       "extracto": "¿Tienes experiencia en facturación, revisión de gastos y manejo de Excel? ¡Esta oportunidad es para ti! Horario: 8:00 a 17:00 hrs. Requisitos: • Licenciatura en Administración, Contabilidad o afín (pasante o titulado). • Experiencia en revisión de facturas conforme al SAT. •…",
       "busquedas": [
         "analista financiero jr"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -470,6 +625,9 @@
       "busquedas": [
         "analista financiero jr",
         "analista de datos financieros"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -486,6 +644,9 @@
       "extracto": "Importante empresa solicita AUXILIAR DE CONTABLE (CONTROL DE INVENTARIOS) Escolaridad; CP, Licenciatura en administración, o Técnico contable, técnico en administración Experiencia mínima de 2 años en control de inventarios de forma administrativa, ingreso de facturas SAE,…",
       "busquedas": [
         "auxiliar contable"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -502,6 +663,9 @@
       "extracto": "NebulaLive, agencia de transmisiones en vivo, busca una persona organizada y atenta al detalle para llevar el control diario de asistencia, gastos y reembolsos. Responsabilidades • Revisar las entradas y salidas del personal, calcular las horas trabajadas y aclarar registros…",
       "busquedas": [
         "auxiliar contable"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -518,6 +682,9 @@
       "extracto": "Dulces El Descuento busca un Auxiliar Administrativo-Contable para realizar la facturación diaria de las ventas de sus sucursales, validar datos fiscales de clientes y mantener actualizado el control de CFDI. La persona también atenderá tickets pendientes y gestionará…",
       "busquedas": [
         "auxiliar contable"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -534,6 +701,9 @@
       "extracto": "Centro Médico De Toluca S.A De C.V busca un Auxiliar Contable a tiempo parcial para apoyar al departamento de contabilidad. Se valorará la flexibilidad horaria y la disposición para aprendizaje práctico en un entorno profesional en Toluca. Se requieren conocimientos básicos de…",
       "busquedas": [
         "auxiliar contable"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -546,11 +716,17 @@
       "fecha_publicacion": "2026-12-14",
       "portal": "LinkedIn",
       "liga": "https://mx.linkedin.com/jobs/view/becario-contable-reci%C3%A9n-egresado-at-grupo-kasa-automotriz-4500727336",
-      "tambien_en": [],
+      "tambien_en": [
+        "Jobrapido.com"
+      ],
       "extracto": "Estamos En Busqueda De Tu Talento Solicitamos BECARIO CONTABLE SI ERES RECIENEGRESADO DE LA CARRERA DE CONTABILIDAD O ADMINISTRACION ESTA ES TU OPORTUNIDAD Proporcionar apoyo administrativo y de control de acuerdo a los procedimientos del área con el fin de agilizar la gestión…",
       "busquedas": [
         "auxiliar contable",
         "analista contable jr"
+      ],
+      "fuentes": [
+        "JSearch",
+        "SerpApi"
       ]
     },
     {
@@ -567,6 +743,9 @@
       "extracto": "• *IT People Talent busca Auxiliar de Nomina Jr en Tlalnepantla de Baz, Estado de México**: • *¿Quiénes somos? • * - Nos dedicamos a la administración de franquicias y servicios de consumo (Retail) a nível global en grandes centros de consumo o tráfico de personas. Hemos tenido…",
       "busquedas": [
         "auxiliar contable"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -583,6 +762,9 @@
       "extracto": "Estamos deseosos de que te sumes a nuestra gran familia, empresa líder, comprometida, exitosa, buscamos personal acostumbrada a enfrentar retos y conseguir objetivos, estamos en busca de personal para cubrir la vacante de BECARIO DE CONTABILIDAD OFRECEMOS: Beca de $7,000…",
       "busquedas": [
         "auxiliar contable"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -599,6 +781,9 @@
       "extracto": "Do you enjoy working with control systems, instrumentation, and industrial technology? Would you like to build a career supporting world-class turbomachinery and energy solutions? Join our Early Career Program! Our Gas Technology Services team supports customers across the…",
       "busquedas": [
         "analista contable jr"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -616,6 +801,9 @@
       "busquedas": [
         "analista contable jr",
         "analista de datos financieros"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -632,6 +820,9 @@
       "extracto": "Descripción del puesto Esta es una posición de tiempo completo y presencial como Auxiliar Jr. de Contabilidad, ubicada en Ciudad de México, en Distribuidora de Bicicletas Benotto Oficial. El puesto implica brindar apoyo en las operaciones contables diarias, incluyendo el…",
       "busquedas": [
         "analista contable jr"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -648,6 +839,9 @@
       "extracto": "Multiservicios De Perforacion Geopetroleros S.A. De C.V. busca un/a auxiliar contable para apoyar en el registro, control y análisis de la información contable en Veracruz. Las responsabilidades incluyen elaboración y revisión de reportes financieros, manejo de información…",
       "busquedas": [
         "analista contable jr"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -664,6 +858,9 @@
       "extracto": "¿Eres estudiante, tienes gran atención al detalle y buscas ganar experiencia práctica? Estamos buscando a un(a) Becario(a) para el área de Contraloría (Contralor Intercompañías) con disponibilidad para iniciar de inmediato. Lugar de trabajo: Circuito de la Industria Norte No 92,…",
       "busquedas": [
         "analista contable jr"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -680,6 +877,9 @@
       "extracto": "BYD Mexico is hiring a Cost Account Specialist at analyst level to analyze, track, and control product and operational costs. Responsibilities include cost and inventory mapping, standard cost and BOM updates, monthly closing support, margin analysis, cost reduction analysis,…",
       "busquedas": [
         "analista contable jr"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -696,6 +896,9 @@
       "extracto": "calendar_today Data de Inclusão 5 de fevereiro de 2026 sort Tipo de Contratação Efetivo work Modelo de Trabalho Presencial work Tipo de Jornada Jornada Padrão location_on Local kobrasol / São José Descrição Descrição das atividades: • Abertura/constituição de empresas; •…",
       "busquedas": [
         "analista contable jr"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -712,6 +915,9 @@
       "extracto": "Laboratorio Médico Del Chopo busca un profesional para asegurar el control financiero y presupuestal de un proyecto de gran magnitud en Toluca, Estado de México. La persona dará seguimiento a costos y recursos, monitoreará el gasto real frente al presupuesto y anticipará…",
       "busquedas": [
         "control presupuestal"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -728,6 +934,9 @@
       "extracto": "Acerca del rol Docente en Línea de Economía, Negocios internacionales, Finanzas, Banca y mercados, Contabilidad, Administración en negocios, Derecho Fiscal. En este rol serás responsable de ser un Docente en línea. Tu labor conectará con nuestra misión global, generando impacto…",
       "busquedas": [
         "profesor finanzas economía"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -744,6 +953,9 @@
       "extracto": "La Universidad Autónoma de Guadalajara busca impartir clases en el área de Ciencias Económicas y Contables, promoviendo el aprendizaje significativo y el desarrollo de competencias profesionales para sus estudiantes. Se requieren maestría y, de ser posible, doctorado, con…",
       "busquedas": [
         "profesor finanzas economía"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -760,6 +972,9 @@
       "extracto": "Únete a la Fuerza Imparable de Financiera Independencia | Analista de Datos (Esquema Híbrido)Somos un grupo financiero mexicano donde el valor humano es la prioridad. Buscamos a un/a Analista de Datos con mentalidad analítica para convertir datos en insights estratégicos de…",
       "busquedas": [
         "analista de datos financieros"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -776,6 +991,9 @@
       "extracto": "Banorte en México busca profesional para administrar y controlar la operación de carteras y liquidez en los Portafolios de inversión, aplicando controles operativos conforme a las Políticas de Inversión de cada cliente. Entre tus funciones estarán informar el valor total de la…",
       "busquedas": [
         "analista de datos financieros"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -792,6 +1010,9 @@
       "extracto": "GP Construcción busca un/a Practicante de Finanzas para integrarse a su equipo en Monterrey. El/la candidato/a trabajará en modelos financieros, análisis de datos y reportes para comités de inversión. Se valoran estudiantes de los últimos tres semestres o recién egresados de…",
       "busquedas": [
         "recién egresado finanzas"
+      ],
+      "fuentes": [
+        "JSearch"
       ]
     },
     {
@@ -808,6 +1029,9 @@
       "extracto": "- Lic. en Contabilidad - 2 años mínimo comprobable en el sector inmobiliario - Sueldo base - Bonos por productividad - Prestaciones de ley - Horario: Lunes a viernes de 8:30 am - 5:00 pm. Sábados de 8:30 am - 2:00 pm.",
       "busquedas": [
         "contable"
+      ],
+      "fuentes": [
+        "Portal del Empleo"
       ]
     },
     {
@@ -824,6 +1048,9 @@
       "extracto": "Empresa especializada en manufactura y maquinado CNC de precisión, orientada a la exportación, busca integrar a su equipo un profesional en Comercio Exterior, organizado, proactivo y con capacidad de aprendizaje y seguimiento. Objetivo del puesto Administrar los pedidos de…",
       "busquedas": [
         "analista"
+      ],
+      "fuentes": [
+        "Portal del Empleo"
       ]
     },
     {
@@ -840,6 +1067,9 @@
       "extracto": "Revisar y analizar solicitudes de crédito, validar información y documentación, consultar los sistemas autorizados, identificar riesgos y posibles inconsistencias, registrar resultados y dar seguimiento a las operaciones crediticias, para contribuir a una adecuada evaluación y…",
       "busquedas": [
         "analista"
+      ],
+      "fuentes": [
+        "Portal del Empleo"
       ]
     },
     {
@@ -856,6 +1086,9 @@
       "extracto": "CUANTIFICACIÓN EN PLANOS, INTEGRACIÓN DE CATÁLOGOS DE CONCEPTOS, ANÁLISIS DE PRECIOS UNITARIOS, EXPLOSIÓN DE INSUMOS Y PROPUESTAS ECONÓMICAS. RAZONAMIENTO LÓGICO-MATEMÁTICO, PENSAMIENTO CRÍTICO, AUTONOMÍA, MANEJO AVANZADO DE NEODATA / OPUS Y EXCEL",
       "busquedas": [
         "analista"
+      ],
+      "fuentes": [
+        "Portal del Empleo"
       ]
     },
     {
@@ -872,6 +1105,9 @@
       "extracto": "EMISIÓN DE FACTURAS CFDI 4.0 Y COMPLEMENTOS DE PAGO, CONCILIACIONES BANCARIAS, CONTROL DE VIÁTICOS DE OBRA, CUENTAS POR COBRAR Y PAGAR. MANEJO DE PORTAL SAT, CONTPAQI Y EXCEL. EXPERIENCIA EN FACTURACIÓN Y CONTROL ADMINISTRATIVO DE EMPRESAS DE SERVICIOS",
       "busquedas": [
         "contable"
+      ],
+      "fuentes": [
+        "Portal del Empleo"
       ]
     },
     {
@@ -888,6 +1124,9 @@
       "extracto": "Apoyar en el cumplimiento de las obligaciones contables y fiscales, elaboracion de papeles de trabajo, determinación de impuestos, presentación de declaraciones y registros y analisis de información contable.",
       "busquedas": [
         "contable"
+      ],
+      "fuentes": [
+        "Portal del Empleo"
       ]
     },
     {
@@ -904,6 +1143,75 @@
       "extracto": "Asesor de Finanzas Sin Experiencia",
       "busquedas": [
         "finanzas"
+      ],
+      "fuentes": [
+        "Portal del Empleo"
+      ]
+    },
+    {
+      "puesto": "Eventual Analista Contabilidad Jr.",
+      "empresa": "Grupo Nacional Provincial",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": "De $14,900 a $14,966 por mes",
+      "fecha_publicacion": "sin especificar",
+      "portal": "SimplyHired",
+      "liga": "https://www.simplyhired.mx/job/5I8sYqJanlzxuJpFqP2mzZkNOJnvRiPgSeAyx0jpQ5eco_h20Qq5ig?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "tambien_en": [
+        "BeBee"
+      ],
+      "extracto": "Eventual Analista de Contabilidad Jr Estamos en búsqueda de un Analista de Contabilidad Jr para unirse a nuestro equipo como eventual. Tu misión será clave: registrar y asegurar la correcta contabilización de las operaciones económicas de la compañía, garantizando que cada…",
+      "busquedas": [
+        "analista contable jr"
+      ],
+      "fuentes": [
+        "SerpApi"
+      ]
+    },
+    {
+      "puesto": "Analista contable fiscal Jr - Proyecto de 6 meses",
+      "empresa": "Hoteles BF",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": "$15 k por mes",
+      "fecha_publicacion": "sin especificar",
+      "portal": "BeBee",
+      "liga": "https://bebee.com/mx/jobs/analista-contable-fiscal-jr-proyecto-de-6-meses-hoteles-bf-cuauhtemoc-ciudad-de-mexico-df--t7xk-941742650?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "tambien_en": [
+        "Jobrapido.com",
+        "Trabajo.org",
+        "Mexico Jobs Expertini"
+      ],
+      "extracto": "Analista Jr. contable - Enfoque en impuestos Proyecto de 6 meses Inicio de labores: Diciembre 2026 Objetivo del puesto Apoyar en el cumplimiento de las obligaciones fiscales de la organización mediante la preparación de papeles de trabajo, cálculos de impuestos, conciliaciones y…",
+      "busquedas": [
+        "analista contable jr"
+      ],
+      "fuentes": [
+        "SerpApi"
+      ]
+    },
+    {
+      "puesto": "Residente de control documental y presupuestal - Zona Polanco",
+      "empresa": "Smart Jobs",
+      "ubicacion": "Ciudad de México, CDMX",
+      "estado": "Ciudad de México",
+      "modalidad": "no remoto",
+      "sueldo": "$20 k por mes",
+      "fecha_publicacion": "2026-12-13",
+      "portal": "Computrabajo",
+      "liga": "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-residente-de-control-documental-y-presupuestal-zona-polanco-en-miguel-hidalgo-61F018B679CA048761373E686DCF3405?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "tambien_en": [
+        "JobLeads",
+        "Jobrapido.com"
+      ],
+      "extracto": "Nos encontramos en búsqueda de un Residente de Control Documental y Presupuestal! Perfil deseado: Organizado, analítico y con alta atención al detalle para asegurar la correcta integración, trazabilidad y actualización de la documentación técnica y administrativa, así como el…",
+      "busquedas": [
+        "control presupuestal"
+      ],
+      "fuentes": [
+        "SerpApi"
       ]
     }
   ]
