@@ -32,15 +32,15 @@
   "ultima_corrida_ok": "2026-12-16",
   "serpapi": {
     "historial": {
-      "2026-12-16": 8
+      "2026-12-16": 16
     },
     "ciclo": "2027-01-17",
     "plan_renewal_date": "2027-01-17",
     "limite_ciclo": 250,
-    "total_searches_left": 250,
-    "this_month_usage": 0,
+    "total_searches_left": 242,
+    "this_month_usage": 8,
     "searches_per_month": 250,
-    "consultas_ciclo": 8,
+    "consultas_ciclo": 16,
     "ultima_ok": "2026-12-16"
   }
 }
