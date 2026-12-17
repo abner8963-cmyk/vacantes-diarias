@@ -10,7 +10,7 @@ on:
   workflow_dispatch:          # botón «Run workflow» para ejecutarlo a mano
     inputs:
       ignorar_limite_dia:
-        description: "Consultar aunque ya se usaron las 9 consultas de hoy (el límite del mes se respeta)"
+        description: "Consultar aunque ya se usaron las 8 consultas de hoy (el límite del ciclo se respeta)"
         type: boolean
         default: false
 

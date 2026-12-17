@@ -46,7 +46,7 @@ Para revisar el filtro, `descartadas_detalle` trae cada vacante descartada con `
 Una consulta por término, con `country=mx`, `date_posted=3days` y una sola página:
 analista presupuestal · analista financiero jr · auxiliar contable · analista contable jr ·
 control presupuestal · profesor finanzas economía · analista de datos financieros ·
-recién egresado finanzas · docente matemáticas.
+docente matemáticas.
 
 ## Portal del Empleo
 
@@ -81,10 +81,16 @@ JSearch (Google for Jobs).
 
 ## Límites
 
-JSearch: máximo **9 consultas por día y 190 al mes**. La cuenta está en [`uso.json`](uso.json); cada
+JSearch: máximo **8 consultas por día y 190 por ciclo**. La cuenta está en [`uso.json`](uso.json); cada
 consulta se cuenta antes de enviarse y, al llegar al límite, el script ya no llama a la API.
 Al correrlo a mano se puede marcar **ignorar_limite_dia** para volver a buscar el mismo día;
-el límite del mes se respeta siempre.
+el límite del ciclo se respeta siempre. Cada ciclo va del 19 al 18 del mes siguiente,
+en horario de la Ciudad de México (`America/Mexico_City`).
+
+Si JSearch avisa que se agotó la cuota, se descuenta la consulta rechazada, se detiene
+la búsqueda en JSearch y se registra el aviso en `errores`. El Portal del Empleo sigue corriendo.
+Cuando JSearch envía encabezados de cuota, `cuota_api` guarda los últimos recibidos
+y la fecha de consulta en `uso.json`. Solo sirven de referencia.
 
 ## Configuración
 

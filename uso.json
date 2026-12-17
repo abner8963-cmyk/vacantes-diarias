@@ -1,10 +1,10 @@
 {
-  "mes": "2026-12",
-  "consultas_mes": 108,
+  "ciclo": "2026-11-19",
+  "consultas_ciclo": 189,
   "dia": "2026-12-16",
   "consultas_dia": 9,
-  "limite_dia": 9,
-  "limite_mes": 190,
+  "limite_dia": 8,
+  "limite_ciclo": 190,
   "historial": {
     "2026-11-18": 18,
     "2026-11-19": 9,

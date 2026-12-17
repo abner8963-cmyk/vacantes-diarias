@@ -31,13 +31,12 @@ CONSULTAS = [
     "control presupuestal",
     "profesor finanzas economía",
     "analista de datos financieros",
-    "recién egresado finanzas",
     "docente matemáticas",
 ]
 PAIS = "mx"
 PUBLICADAS = "3days"
-LIMITE_DIA = 9
-LIMITE_MES = 190
+LIMITE_DIA = 8
+LIMITE_CICLO = 190
 TZ = ZoneInfo("America/Mexico_City")
 RAIZ = Path(__file__).resolve().parent
 ARCHIVO_USO = RAIZ / "uso.json"
@@ -115,13 +114,20 @@ def leer_uso(hoy):
         uso = json.loads(ARCHIVO_USO.read_text(encoding="utf-8"))
     except (FileNotFoundError, json.JSONDecodeError):
         uso = {}
-    mes, dia = hoy.strftime("%Y-%m"), hoy.strftime("%Y-%m-%d")
-    if uso.get("mes") != mes:
-        uso["mes"], uso["consultas_mes"] = mes, 0
+    dia = hoy.date().isoformat()
+    inicio = hoy.date()
+    if inicio.day < 19:
+        inicio = inicio.replace(day=1) - timedelta(days=1)
+    ciclo = inicio.replace(day=19).isoformat()
+    historial = uso.setdefault("historial", {})
+    if uso.get("ciclo") != ciclo:
+        uso["ciclo"] = ciclo
+        uso["consultas_ciclo"] = sum(n for fecha, n in historial.items() if ciclo <= fecha <= dia)
+    for campo in ("mes", "consultas_mes", "limite_mes"):
+        uso.pop(campo, None)
     if uso.get("dia") != dia:
         uso["dia"], uso["consultas_dia"] = dia, 0
-    uso["limite_dia"], uso["limite_mes"] = LIMITE_DIA, LIMITE_MES
-    uso.setdefault("historial", {})
+    uso["limite_dia"], uso["limite_ciclo"] = LIMITE_DIA, LIMITE_CICLO
     return uso
 
 
@@ -130,15 +136,15 @@ def guardar_uso(uso):
 
 
 def ignorar_limite_dia():
-    """Corrida manual con la casilla «ignorar_limite_dia»: solo se respeta el límite del mes."""
+    """Corrida manual con la casilla «ignorar_limite_dia»: solo se respeta el límite del ciclo."""
     return os.environ.get("IGNORAR_LIMITE_DIA", "").strip().lower() == "true"
 
 
 def quedan(uso):
-    mes = LIMITE_MES - uso["consultas_mes"]
+    ciclo = LIMITE_CICLO - uso["consultas_ciclo"]
     if ignorar_limite_dia():
-        return max(0, min(len(CONSULTAS), mes))
-    return max(0, min(LIMITE_DIA - uso["consultas_dia"], mes))
+        return max(0, min(len(CONSULTAS), ciclo))
+    return max(0, min(LIMITE_DIA - uso["consultas_dia"], ciclo))
 
 
 # ---------- API ----------
@@ -146,21 +152,53 @@ class ErrorClave(Exception):
     pass
 
 
-def buscar(consulta, clave):
+class ErrorCuota(Exception):
+    pass
+
+
+def cuota_agotada(mensaje):
+    texto = norm(mensaje)
+    limite = r"(?:ratelimit|limite?|quota|cuota)s?"
+    exceso = r"(?:exceed|reach|exhaust|deplet|agot|super|exced|alcanz|rebas)\w*"
+    return ("too many requests" in texto or
+            (re.search(fr"\b{limite}\b", texto) and re.search(fr"\b{exceso}", texto)))
+
+
+def buscar(consulta, clave, uso):
     params = {"query": consulta, "country": PAIS, "date_posted": PUBLICADAS, "num_pages": 1}
     req = urllib.request.Request(API_URL + "?" + urllib.parse.urlencode(params),
                                  headers={"x-api-key": clave, "Accept": "application/json",
                                           "User-Agent": "vacantes-diarias/1.0"})
     try:
-        with urllib.request.urlopen(req, timeout=90) as r:
-            datos = json.loads(r.read().decode("utf-8"))
+        respuesta = urllib.request.urlopen(req, timeout=90)
     except urllib.error.HTTPError as e:
-        cuerpo = e.read().decode("utf-8", "replace")[:300]
-        if e.code in (401, 403):
-            raise ErrorClave(f"HTTP {e.code}: la clave no es válida o no tiene acceso a JSearch. {cuerpo}")
-        if e.code == 429:
-            raise ErrorClave(f"HTTP 429: se agotó el límite de la API. {cuerpo}")
-        raise RuntimeError(f"HTTP {e.code}: {cuerpo}")
+        respuesta = e
+    with respuesta as r:
+        codigo = r.status
+        encabezados = {k: v for k, v in (r.headers or {}).items() if re.search("rate-?limit|quota", k, re.I)}
+        if encabezados:
+            uso["cuota_api"] = {"consultado": ahora().isoformat(timespec="seconds"), "encabezados": encabezados}
+        if codigo == 429:
+            raise ErrorCuota(codigo)
+        cuerpo = r.read().decode("utf-8", "replace")
+    try:
+        datos = json.loads(cuerpo)
+    except json.JSONDecodeError:
+        if codigo < 400 and not cuota_agotada(cuerpo):
+            raise
+        datos = cuerpo
+    # Evita confundir el texto de las vacantes con un aviso de cuota.
+    mensaje = datos
+    if isinstance(datos, dict) and codigo < 400:
+        mensaje = {k: v for k, v in datos.items() if k != "data"}
+        if isinstance(datos.get("data"), dict):
+            mensaje["data"] = {k: v for k, v in datos["data"].items() if k != "jobs"}
+    if cuota_agotada(mensaje):
+        raise ErrorCuota(codigo)
+    if codigo in (401, 403):
+        raise ErrorClave(f"HTTP {codigo}: la clave no es válida o no tiene acceso a JSearch. {cuerpo[:300]}")
+    if codigo >= 400:
+        raise RuntimeError(f"HTTP {codigo}: {cuerpo[:300]}")
     data = datos.get("data") or {}
     trabajos = data.get("jobs") if isinstance(data, dict) else data
     return trabajos or []
@@ -610,14 +648,28 @@ def main():
         codigo = 1
     elif disponibles == 0:
         print(f"JSearch: límite alcanzado ({uso['consultas_dia']}/{LIMITE_DIA} hoy, "
-              f"{uso['consultas_mes']}/{LIMITE_MES} este mes). No se consulta la API.")
+              f"{uso['consultas_ciclo']}/{LIMITE_CICLO} este ciclo). No se consulta la API.")
     for consulta in CONSULTAS[:disponibles]:
         uso["consultas_dia"] += 1
-        uso["consultas_mes"] += 1
+        uso["consultas_ciclo"] += 1
         uso["historial"][dia] = uso["historial"].get(dia, 0) + 1
-        guardar_uso(uso)  # se cuenta antes de enviar: el límite del mes nunca se rebasa
+        guardar_uso(uso)  # se cuenta antes de enviar: el límite del ciclo nunca se rebasa
         try:
-            trabajos = buscar(consulta, clave)
+            trabajos = buscar(consulta, clave, uso)
+        except ErrorCuota as e:
+            uso["consultas_dia"] -= 1
+            uso["consultas_ciclo"] -= 1
+            uso["historial"][dia] -= 1
+            if not uso["historial"][dia]:
+                del uso["historial"][dia]
+            guardar_uso(uso)
+            pendientes = disponibles - len(detalle)
+            msg = f"Se agotó la cuota de JSearch (HTTP {e}). Consultas sin hacer: {pendientes} (incluida la rechazada)."
+            print(f"[{consulta}] {msg}")
+            detalle.append({"consulta": consulta, "error": msg})
+            errores.append({"fuente": "JSearch", "error": msg})
+            codigo = 1
+            break
         except ErrorClave as e:
             print(f"[{consulta}] {e}")
             detalle.append({"consulta": consulta, "error": str(e)[:200]})
@@ -691,7 +743,7 @@ def main():
     linkedin_anterior, linkedin_actual = contar_linkedin(aceptados)
     resumen = (f"## Vacantes del {dia}\n\n**{len(vacantes)}** vacantes en la zona, remotas o sin especificar "
                f"({sin_especificar} sin especificar) · {len(descartadas)} descartadas por ubicación · "
-               f"consultas JSearch: {uso['consultas_dia']}/{LIMITE_DIA} hoy, {uso['consultas_mes']}/{LIMITE_MES} este mes · "
+               f"consultas JSearch: {uso['consultas_dia']}/{LIMITE_DIA} hoy, {uso['consultas_ciclo']}/{LIMITE_CICLO} este ciclo · "
                f"{PORTAL}: {nuevas_portal} nuevas en {resumen_portal.get('peticiones', 0)} peticiones\n\n"
                + "\n".join(f"- {p}: {n}" for p, n in salida["por_portal"].items()) + "\n"
                + f"\nLinkedIn (JSearch): {linkedin_anterior} con job_publisher, {linkedin_actual} con apply_options\n"
