@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Busca vacantes en JSearch (OpenWeb Ninja) y en el Portal del Empleo (STPS) y guarda las de la zona centro o remotas.
+"""Busca vacantes en JSearch (OpenWeb Ninja), SerpApi y en el Portal del Empleo (STPS) y guarda las de la zona centro o remotas.
 
 Documentación de la API: https://www.openwebninja.com/api/jsearch
 Especificación usada:   https://openwebninja.s3.us-east-1.amazonaws.com/portal/openapi/jsearch.yaml
   GET https://api.openwebninja.com/jsearch/search-v2, encabezado x-api-key.
   Cada página (hasta 10 vacantes) consume un crédito, por eso num_pages = 1.
 
-La clave se lee de la variable de entorno JSEARCH_API_KEY (secreto de GitHub). JSearch solo usa la biblioteca
+JSearch y SerpApi leen JSEARCH_API_KEY y SERPAPI_KEY del entorno y usan la biblioteca
 estándar; el Portal del Empleo necesita Playwright (si falta, se registra en «errores» y se sigue).
 """
 import json
@@ -204,6 +204,107 @@ def buscar(consulta, clave, uso):
     return trabajos or []
 
 
+# ---------- SerpApi ----------
+LIMITE_SERPAPI = 250
+
+
+def pedir_serpapi(ruta, clave, **params):
+    # La URL contiene la clave. Nunca propagar la excepción original ni el cuerpo de error.
+    params["api_key"] = clave
+    try:
+        url = f"https://serpapi.com/{ruta}.json?" + urllib.parse.urlencode(params)
+        with urllib.request.urlopen(url, timeout=90) as r:
+            if r.status >= 400:
+                return r.status, {}
+            datos = json.load(r)
+    except urllib.error.HTTPError as e:
+        return e.code, {}
+    except Exception:
+        return None, {}
+    if not isinstance(datos, dict):
+        return None, {}
+    return 200, datos
+
+
+def preparar_serpapi(s, clave, dia, errores):
+    codigo, cuenta = pedir_serpapi("account", clave)
+    if codigo != 200 or cuenta.get("error"):
+        msg = f"HTTP {codigo}" if codigo else "respuesta inválida o error de red"
+        errores.append({"fuente": "SerpApi", "error": f"No se pudo consultar la cuenta ({msg})."})
+        if codigo in (401, 403, 429):
+            return 0
+        cuenta = {}
+
+    renovacion = cuenta.get("plan_renewal_date")
+    try:
+        fecha = datetime.fromisoformat(renovacion.removesuffix(" UTC")) if isinstance(renovacion, str) else None
+    except (ValueError, TypeError):
+        fecha = None
+    anterior = s.get("plan_renewal_date")
+    if not fecha:
+        renovacion = anterior if anterior and anterior[:10] > dia else None
+    ciclo = renovacion or dia[:7]
+    s.setdefault("historial", {})
+    previo = s.get("ciclo") or anterior
+    # Al recuperar la cuenta tras un fallo, conservar lo contado en el mes en curso.
+    if previo and previo != ciclo and (anterior or previo != dia[:7]):
+        s["consultas_ciclo"] = 0
+    s.update(ciclo=ciclo, plan_renewal_date=renovacion, limite_ciclo=LIMITE_SERPAPI)
+    for campo in ("total_searches_left", "this_month_usage", "searches_per_month"):
+        valor = cuenta.get(campo)
+        if type(valor) is int and valor >= 0:
+            s[campo] = valor
+        elif previo != ciclo or cuenta:
+            s.pop(campo, None)
+    s["consultas_ciclo"] = max(s.get("consultas_ciclo", 0), s.get("this_month_usage", 0))
+    saldo = s.get("total_searches_left", 10)
+    if not cuenta and "this_month_usage" in s:
+        saldo -= s["consultas_ciclo"] - s["this_month_usage"]
+    return max(0, min(10, LIMITE_SERPAPI - s["consultas_ciclo"], saldo))
+
+
+def fecha_serpapi(texto, hoy):
+    if not texto:
+        return SIN_ESPECIFICAR
+    m = re.fullmatch(r"(?:hace )?(\d+|un|una|a|an) (segundos?|seconds?|minutos?|minutes?|horas?|hours?|"
+                     r"dias?|days?|semanas?|weeks?|mes(?:es)?|months?|anos?|years?)(?: ago)?", norm(texto))
+    if not m:
+        print(f"[SerpApi] Fecha sin reconocer: {texto}")
+        return SIN_ESPECIFICAR
+    cantidad, unidad = m.groups()
+    n = int(cantidad) if cantidad.isdigit() else 1
+    if unidad.startswith(("dia", "day")):
+        dias = n
+    elif unidad.startswith(("seg", "sec")):
+        dias = n // 86400
+    elif unidad.startswith("min"):
+        dias = n // 1440
+    elif unidad.startswith(("hor", "hour")):
+        dias = n // 24
+    else:
+        return None
+    if dias <= 3:
+        return (hoy.date() - timedelta(days=dias)).isoformat()
+
+
+def trabajo_serpapi(item, hoy):
+    ext = item.get("detected_extensions") or {}
+    fecha = fecha_serpapi(ext.get("posted_at"), hoy)
+    if not fecha:
+        return None
+    opciones = [{"publisher": o.get("title"), "apply_link": o.get("link")}
+                for o in item.get("apply_options") or [] if o.get("link")]
+    return {
+        "job_title": item.get("title"), "employer_name": item.get("company_name"),
+        "job_location": item.get("location"),
+        "job_publisher": re.sub(r"^a trav[ée]s de\s+", "", item.get("via") or "", flags=re.I),
+        "job_apply_link": opciones[0]["apply_link"] if opciones else item.get("share_link"),
+        "apply_options": opciones, "job_description": item.get("description"),
+        "job_salary_string": ext.get("salary"), "job_is_remote": ext.get("work_from_home"),
+        "job_posted_at": fecha,
+    }
+
+
 # ---------- Filtros y formato ----------
 def lugar_completo(job):
     """Ubicación tal como la escribe la API, sin el portal: 'México (y 1 ubicación más) • a través de X' -> 'México (y 1 ubicación más)'."""
@@ -391,6 +492,7 @@ class Deduplicador:
 
     def agregar(self, v, ligas=()):
         v.setdefault("tambien_en", [])
+        v.setdefault("fuentes", [PORTAL if v["portal"] == PORTAL else "JSearch"])
         claves = []
         if norm(v["puesto"]) and norm(v["empresa"]) not in ("", "confidencial", "empresa confidencial"):
             claves.append("pe:" + norm(v["puesto"]) + "|" + norm(v["empresa"]))
@@ -402,6 +504,9 @@ class Deduplicador:
                     claves.append("liga:" + limpia)
         previa = next((self.por_clave[k] for k in claves if k in self.por_clave), None)
         if previa is not None:
+            for fuente in v["fuentes"]:
+                if fuente not in previa["fuentes"]:
+                    previa["fuentes"].append(fuente)
             for b in v["busquedas"]:
                 if b not in previa["busquedas"]:
                     previa["busquedas"].append(b)
@@ -520,6 +625,7 @@ def portal_convertir(item, estado, terminos):
         "sueldo": portal_sueldo(item),
         "fecha_publicacion": portal_fecha(item),
         "portal": PORTAL,
+        "fuentes": [PORTAL],
         "liga": portal_liga(item),
         "tambien_en": [],
         "extracto": extracto(descripcion),
@@ -636,8 +742,31 @@ def main():
         for d in previo.get("descartadas_detalle", []):
             descartar(d)
 
-    # ---- JSearch ----
     aceptados = []
+
+    def agregar_trabajos(fuente, consulta, trabajos):
+        en_zona = nuevas = 0
+        for job in trabajos:
+            if job is None:  # fuera del plazo de SerpApi
+                continue
+            pais = (job.get("job_country") or "").upper()
+            if not es_remoto(job) and (pais not in ("", "MX") or zona(job) is None):  # las remotas pasan siempre
+                descartar(descartada(job))
+                continue
+            en_zona += 1
+            if fuente == "JSearch":
+                aceptados.append((job, consulta))
+            candidatas = opciones(job)
+            v = convertir(job, consulta, candidatas)
+            v["fuentes"] = [fuente]
+            nuevas += dedup.agregar(v, (liga for _, liga in candidatas))
+        detalle.append({"fuente": fuente, "consulta": consulta, "encontradas": len(trabajos),
+                        "en_zona_o_remotas": en_zona, "nuevas": nuevas})
+        print(f"[{fuente} · {consulta}] {len(trabajos)} encontradas, "
+              f"{en_zona} en la zona, remotas o sin especificar, {nuevas} nuevas")
+
+    # ---- JSearch ----
+    sin_cuota = False
     clave = os.environ.get("JSEARCH_API_KEY", "").strip()
     uso = leer_uso(hoy)
     disponibles = quedan(uso) if clave else 0
@@ -656,7 +785,9 @@ def main():
         guardar_uso(uso)  # se cuenta antes de enviar: el límite del ciclo nunca se rebasa
         try:
             trabajos = buscar(consulta, clave, uso)
+            agregar_trabajos("JSearch", consulta, trabajos)
         except ErrorCuota as e:
+            sin_cuota = True
             uso["consultas_dia"] -= 1
             uso["consultas_ciclo"] -= 1
             uso["historial"][dia] -= 1
@@ -666,36 +797,81 @@ def main():
             pendientes = disponibles - len(detalle)
             msg = f"Se agotó la cuota de JSearch (HTTP {e}). Consultas sin hacer: {pendientes} (incluida la rechazada)."
             print(f"[{consulta}] {msg}")
-            detalle.append({"consulta": consulta, "error": msg})
+            detalle.append({"fuente": "JSearch", "consulta": consulta, "error": msg})
             errores.append({"fuente": "JSearch", "error": msg})
             codigo = 1
             break
         except ErrorClave as e:
             print(f"[{consulta}] {e}")
-            detalle.append({"consulta": consulta, "error": str(e)[:200]})
+            detalle.append({"fuente": "JSearch", "consulta": consulta, "error": str(e)[:200]})
             errores.append({"fuente": "JSearch", "error": str(e)[:300]})
             codigo = 1
             break
         except Exception as e:  # red, tiempo de espera, JSON inválido
-            print(f"[{consulta}] error: {e}")
-            detalle.append({"consulta": consulta, "error": str(e)[:200]})
-            errores.append({"fuente": "JSearch", "error": f"{consulta}: {str(e)[:250]}"})
+            msg = str(e)[:200]
+            print(f"[{consulta}] {msg}")
+            detalle.append({"fuente": "JSearch", "consulta": consulta, "error": msg})
+            errores.append({"fuente": "JSearch", "error": f"{consulta}: {msg}"})
             continue
-        en_zona = nuevas = 0
-        for job in trabajos:
-            pais = (job.get("job_country") or "").upper()
-            if not es_remoto(job) and (pais not in ("", "MX") or zona(job) is None):  # las remotas pasan siempre
-                descartar(descartada(job))
-                continue
-            en_zona += 1
-            aceptados.append((job, consulta))
-            candidatas = opciones(job)
-            nuevas += dedup.agregar(convertir(job, consulta, candidatas), (liga for _, liga in candidatas))
-        detalle.append({"consulta": consulta, "encontradas": len(trabajos), "en_zona_o_remotas": en_zona, "nuevas": nuevas})
-        print(f"[{consulta}] {len(trabajos)} encontradas, {en_zona} en la zona, remotas o sin especificar, {nuevas} nuevas")
         time.sleep(1)
-    if clave and (any("error" not in d for d in detalle) or disponibles == 0):
-        uso["ultima_corrida_ok"] = dia  # la corrida de respaldo (5:40) lo lee y ya no consulta
+    jsearch_ok = any(d["fuente"] == "JSearch" and "error" not in d for d in detalle)
+    guardar_uso(uso)
+
+    # ---- SerpApi ----
+    s = uso.setdefault("serpapi", {})
+    llave = os.environ.get("SERPAPI_KEY", "").strip()
+    respaldo = os.environ.get("GITHUB_EVENT_NAME") == "schedule" and s.get("ultima_ok") == dia
+    limite = 0
+    if not llave:
+        codigo = 1
+        errores.append({"fuente": "SerpApi", "error": "Falta el secreto SERPAPI_KEY."})
+    elif not respaldo:
+        limite = preparar_serpapi(s, llave, dia, errores)
+    serpapi_ok = False
+    for consulta in CONSULTAS[:limite]:
+        historial = s["historial"]
+        historial[dia] = historial.get(dia, 0) + 1
+        s["consultas_ciclo"] += 1
+        guardar_uso(uso)
+        estado, datos = pedir_serpapi("search", llave, engine="google_jobs", q=consulta, gl=PAIS, hl="es")
+        if estado and estado >= 400:
+            s["consultas_ciclo"] -= 1
+            historial[dia] -= 1
+            if not historial[dia]:
+                del historial[dia]
+            guardar_uso(uso)
+        try:
+            if estado != 200:
+                raise ValueError
+            if datos.get("error") == "Google hasn't returned any results for this query.":
+                items = []
+            elif datos.get("error"):
+                raise ValueError
+            else:
+                items = datos["jobs_results"]
+            # También descartar resultados que reflejen la clave en una liga o en el texto.
+            contenido = json.dumps(items, ensure_ascii=False)
+            if (not isinstance(items, list) or llave in contenido or
+                    json.dumps(llave, ensure_ascii=False)[1:-1] in contenido or
+                    urllib.parse.quote_plus(llave) in contenido):
+                raise ValueError
+            trabajos = [trabajo_serpapi(item, hoy) for item in items]
+            agregar_trabajos("SerpApi", consulta, trabajos)
+        except Exception:
+            msg = {429: "Cuota agotada (HTTP 429).", 401: "Clave inválida (HTTP 401)."}.get(
+                estado, f"HTTP {estado}" if estado and estado >= 400 else "Error de red o respuesta inválida.")
+            detalle.append({"fuente": "SerpApi", "consulta": consulta, "error": msg})
+            errores.append({"fuente": "SerpApi", "error": f"{consulta}: {msg}"})
+            if estado in (401, 403, 429):
+                codigo = 1
+                break
+            continue
+        serpapi_ok = True
+        s["ultima_ok"] = dia
+        guardar_uso(uso)
+        time.sleep(1)
+    if (clave and (jsearch_ok or disponibles == 0)) or (sin_cuota and s.get("ultima_ok") == dia):
+        uso["ultima_corrida_ok"] = dia
     guardar_uso(uso)
 
     # ---- Portal del Empleo: si falla, queda en «errores» y el resto sigue ----
@@ -708,7 +884,6 @@ def main():
     if resumen_portal:
         resumen_portal["nuevas"] = nuevas_portal
 
-    jsearch_ok = any("error" not in d for d in detalle)
     portal_ok = any(e.get("paginas") for e in resumen_portal.get("por_estado", []))
     vacantes = dedup.lista
     por_ubicacion = {}
@@ -716,6 +891,25 @@ def main():
         donde = d["ubicacion"] or "sin ubicación"
         por_ubicacion[donde] = por_ubicacion.get(donde, 0) + 1
     sin_especificar = sum(v["estado"] == SIN_ESPECIFICAR for v in vacantes)
+    por_fuente = {}
+    for fuente in ("JSearch", "SerpApi"):
+        consultas = [d for d in detalle if d["fuente"] == fuente]
+        por_fuente[fuente] = {
+            "encontradas": sum(d.get("encontradas", 0) for d in consultas),
+            "aceptadas": sum(d.get("en_zona_o_remotas", 0) for d in consultas),
+            "total_dia": sum(fuente in v["fuentes"] for v in vacantes),
+        }
+    por_fuente[PORTAL] = {
+        "encontradas": sum(e.get("revisadas", 0) for e in resumen_portal.get("por_estado", [])),
+        "aceptadas": len(del_portal),
+        "total_dia": sum(PORTAL in v["fuentes"] for v in vacantes),
+    }
+    compartidas = sum("JSearch" in v["fuentes"] and "SerpApi" in v["fuentes"] for v in vacantes)
+    lineas = "".join(f"- {f}: {c['encontradas']} encontradas, {c['aceptadas']} aceptadas, "
+                     f"{c['total_dia']} en el día\n" for f, c in por_fuente.items())
+    por_fuente["compartidas_jsearch_serpapi"] = compartidas
+    for d in previo.get("consultas", []):
+        d.setdefault("fuente", "JSearch")
     salida = {
         "fecha": dia,
         "generado": hoy.isoformat(timespec="seconds"),
@@ -727,12 +921,13 @@ def main():
         "total": len(vacantes),
         "sin_especificar": sin_especificar,
         "por_portal": resumen_portales(vacantes),
+        "por_fuente": por_fuente,
         "descartadas": len(descartadas),
         "descartadas_por_ubicacion": dict(sorted(por_ubicacion.items(), key=lambda x: (-x[1], x[0]))),
         "descartadas_detalle": descartadas,
         "vacantes": vacantes,
     }
-    if jsearch_ok or portal_ok:  # si todo falló, no se tocan los resultados anteriores
+    if jsearch_ok or serpapi_ok or portal_ok:  # si todo falló, no se tocan los resultados anteriores
         CARPETA.mkdir(exist_ok=True)
         texto = json.dumps(salida, ensure_ascii=False, indent=2) + "\n"
         archivo_dia.write_text(texto, encoding="utf-8")
@@ -745,6 +940,7 @@ def main():
                f"({sin_especificar} sin especificar) · {len(descartadas)} descartadas por ubicación · "
                f"consultas JSearch: {uso['consultas_dia']}/{LIMITE_DIA} hoy, {uso['consultas_ciclo']}/{LIMITE_CICLO} este ciclo · "
                f"{PORTAL}: {nuevas_portal} nuevas en {resumen_portal.get('peticiones', 0)} peticiones\n\n"
+               + lineas + f"- Compartidas por JSearch y SerpApi en el día: {compartidas}\n\n"
                + "\n".join(f"- {p}: {n}" for p, n in salida["por_portal"].items()) + "\n"
                + f"\nLinkedIn (JSearch): {linkedin_anterior} con job_publisher, {linkedin_actual} con apply_options\n"
                + "".join(f"\n> ⚠️ {e['fuente']}: {e['error']}" for e in errores) + "\n")

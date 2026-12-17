@@ -40,7 +40,7 @@ jobs:
           ok=$(python3 -c "import json; print(json.load(open('uso.json')).get('ultima_corrida_ok', ''))" 2>/dev/null || true)
           if [ "$ok" = "$hoy" ]; then
             echo "salir=true" >> "$GITHUB_OUTPUT"
-            echo "Ya hubo una corrida exitosa hoy ($hoy): esta corrida de respaldo termina sin gastar consultas de JSearch." | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "Ya hubo una corrida exitosa hoy ($hoy): esta corrida de respaldo termina sin gastar consultas de JSearch ni SerpApi." | tee -a "$GITHUB_STEP_SUMMARY"
           fi
 
       - uses: actions/setup-python@v5
@@ -60,6 +60,7 @@ jobs:
         if: steps.ya.outputs.salir != 'true'
         env:
           JSEARCH_API_KEY: ${{ secrets.JSEARCH_API_KEY }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           IGNORAR_LIMITE_DIA: ${{ inputs.ignorar_limite_dia }}
         run: python buscar_vacantes.py
 
