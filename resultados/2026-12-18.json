@@ -1,0 +1,421 @@
+{
+  "fecha": "2026-12-18",
+  "generado": "2026-12-18T10:32:36-06:00",
+  "pais": "mx",
+  "publicadas": "3days",
+  "consultas": [
+    {
+      "fuente": "JSearch",
+      "consulta": "analista presupuestal",
+      "error": "Se agotó la cuota de JSearch (HTTP 429). Consultas sin hacer: 1 (incluida la rechazada)."
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "analista presupuestal",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "analista financiero jr",
+      "encontradas": 10,
+      "en_zona_o_remotas": 2,
+      "nuevas": 2
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "auxiliar contable",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "analista contable jr",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "control presupuestal",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "profesor finanzas economía",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "analista de datos financieros",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "docente matemáticas",
+      "encontradas": 10,
+      "en_zona_o_remotas": 4,
+      "nuevas": 4
+    }
+  ],
+  "portal_empleo": {
+    "url": "https://www.empleo.gob.mx",
+    "consultado": "2026-12-18T10:32:36-06:00",
+    "publicadas_desde": "2026-12-15",
+    "terminos": [
+      "analista",
+      "contable",
+      "contabilidad",
+      "finanzas",
+      "presupuesto",
+      "auxiliar administrativo"
+    ],
+    "peticiones": 9,
+    "por_estado": [
+      {
+        "estado": "Ciudad de México",
+        "paginas": 3,
+        "revisadas": 150,
+        "recientes": 143,
+        "coinciden": 4
+      },
+      {
+        "estado": "Estado de México",
+        "paginas": 2,
+        "revisadas": 100,
+        "recientes": 54,
+        "coinciden": 0
+      },
+      {
+        "estado": "Hidalgo",
+        "paginas": 1,
+        "revisadas": 50,
+        "recientes": 18,
+        "coinciden": 2
+      },
+      {
+        "estado": "Tlaxcala",
+        "paginas": 1,
+        "revisadas": 50,
+        "recientes": 6,
+        "coinciden": 0
+      },
+      {
+        "estado": "Puebla",
+        "paginas": 1,
+        "revisadas": 50,
+        "recientes": 37,
+        "coinciden": 0
+      }
+    ],
+    "nuevas": 6
+  },
+  "errores": [
+    {
+      "fuente": "JSearch",
+      "error": "Se agotó la cuota de JSearch (HTTP 429). Consultas sin hacer: 1 (incluida la rechazada)."
+    }
+  ],
+  "total": 12,
+  "sin_especificar": 2,
+  "por_portal": {
+    "Portal del Empleo": 6,
+    "BeBee": 1,
+    "Computrabajo": 1,
+    "Glassdoor": 1,
+    "Indeed": 1,
+    "Recruit.net": 1,
+    "SimplyHired": 1
+  },
+  "por_fuente": {
+    "JSearch": {
+      "encontradas": 0,
+      "aceptadas": 0,
+      "total_dia": 0
+    },
+    "SerpApi": {
+      "encontradas": 20,
+      "aceptadas": 6,
+      "total_dia": 6
+    },
+    "Portal del Empleo": {
+      "encontradas": 400,
+      "aceptadas": 6,
+      "total_dia": 6
+    },
+    "compartidas_jsearch_serpapi": 0
+  },
+  "descartadas": 2,
+  "descartadas_por_ubicacion": {
+    "Aguascalientes, Ags.": 1,
+    "Zacatecas, Zac.": 1
+  },
+  "descartadas_detalle": [
+    {
+      "puesto": "Analista Financiero Jr",
+      "empresa": "FIBRA SHOP",
+      "ubicacion": "Zacatecas, Zac.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "Indeed"
+    },
+    {
+      "puesto": "Accounting & Finance Jr. Manager",
+      "empresa": "Sumitomo Electric",
+      "ubicacion": "Aguascalientes, Ags.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "LinkedIn"
+    }
+  ],
+  "vacantes": [
+    {
+      "puesto": "Analista Financiero JR",
+      "empresa": "Banorte",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": "De $25 k a $30 k por mes",
+      "fecha_publicacion": "sin especificar",
+      "portal": "BeBee",
+      "liga": "https://bebee.com/mx/jobs/analista-financiero-jr-banorte-leon--techmap_mx_21387751?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "tambien_en": [],
+      "extracto": "EJECUTIVO EN DESARROLLO DE BANCA EMPRESARIAL En Banorte buscamos talento único, fuerte y extraordinario, que impulse la transformación e innovación del país, convirtiéndonos en un gran aliado para crecer fuerte con México. Estamos convencidos que la combinación de solidaridad,…",
+      "busquedas": [
+        "analista financiero jr"
+      ],
+      "fuentes": [
+        "SerpApi"
+      ]
+    },
+    {
+      "puesto": "Analista de Finanzas (Temporal 3 meses)",
+      "empresa": "Coca-Cola FEMSA",
+      "ubicacion": "sin especificar",
+      "estado": "sin especificar",
+      "modalidad": "no remoto",
+      "sueldo": "$14 k por mes",
+      "fecha_publicacion": "sin especificar",
+      "portal": "Glassdoor",
+      "liga": "https://www.glassdoor.com.mx/job-listing/jv?jl=1010328879208&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "tambien_en": [
+        "BeBee"
+      ],
+      "extracto": "Somos Coca-Cola Femsa (KOF), el embotellador y comercializador más grande del mundo por volumen del sistema Coca-Cola. Diariamente servimos a más de 381 millones de personas, tenemos presencia en 11 países en Latinoamérica, uno de los mercados de más rápido crecimiento para la…",
+      "busquedas": [
+        "analista financiero jr"
+      ],
+      "fuentes": [
+        "SerpApi"
+      ]
+    },
+    {
+      "puesto": "Matemáticas I",
+      "empresa": "Universidad Tecnológica de México",
+      "ubicacion": "Ciudad de México, CDMX",
+      "estado": "Ciudad de México",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "sin especificar",
+      "portal": "Indeed",
+      "liga": "https://mx.indeed.com/viewjob?jk=579b5f930644a5ee&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "tambien_en": [
+        "Trabaja En UNITEC",
+        "JobLeads",
+        "SimplyHired",
+        "Jooble",
+        "Jobrapido.com",
+        "BeBee",
+        "Trabajo.org"
+      ],
+      "extracto": "Docente de Preparatoria – Matemáticas I ACERCA del rol En este rol serás responsable de impartir la asignatura de Matemáticas I a nivel Bachillerato / Preparatoria, guiando a las y los estudiantes en la transición académica hacia el pensamiento lógico, analítico y abstracto. Tu…",
+      "busquedas": [
+        "docente matemáticas"
+      ],
+      "fuentes": [
+        "SerpApi"
+      ]
+    },
+    {
+      "puesto": "Docente de Matematicas Secundaria",
+      "empresa": "LA PAZ",
+      "ubicacion": "Los Reyes Acaquilpan, Méx.",
+      "estado": "Estado de México",
+      "modalidad": "no remoto",
+      "sueldo": "$90 por hora",
+      "fecha_publicacion": "2026-12-18",
+      "portal": "SimplyHired",
+      "liga": "https://www.simplyhired.mx/job/TQRiMo4Oo0h10suiXOvAWC6snmJlco9T9HA5gAczM4zJd3e44UpCew?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "tambien_en": [],
+      "extracto": "Colegio particular solicita docente para impartir la asignatura de Matematicas a nivel Secundaria, indispensable contar con titulo y cedula profesional en carreras relacionadas a la materia (ingenierias, matematicas, fisica, industrial, etc.) Experiencia Docente necesaria 15…",
+      "busquedas": [
+        "docente matemáticas"
+      ],
+      "fuentes": [
+        "SerpApi"
+      ]
+    },
+    {
+      "puesto": "Docente Matemáticas Bgc / Uteg Lázaro Cárdenas",
+      "empresa": "Universidad Latinoamericana Ula",
+      "ubicacion": "Ciudad de México, CDMX",
+      "estado": "Ciudad de México",
+      "modalidad": "no remoto",
+      "sueldo": null,
+      "fecha_publicacion": "2026-12-16",
+      "portal": "Recruit.net",
+      "liga": "https://www.recruit.net/job/docente-matematicas-bgc-uteg-lazaro-jobs/9B847F50C8A75198?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "tambien_en": [],
+      "extracto": "Objetivo del puesto: Impartir clases a los estudiantes una formación sólida y actualizada a nivel Licenciatura. Requisitos: Título indispensable en Licenciatura en Matemáticas, Administración,Ingenieria o Contaduría. Experiencia docense mínima de 6 meses o de lo contrario en su…",
+      "busquedas": [
+        "docente matemáticas"
+      ],
+      "fuentes": [
+        "SerpApi"
+      ]
+    },
+    {
+      "puesto": "Docente de Matemáticas Bilingüe – Primaria Alta",
+      "empresa": "Colegio Nuevo Polanco",
+      "ubicacion": "Ciudad de México, CDMX",
+      "estado": "Ciudad de México",
+      "modalidad": "no remoto",
+      "sueldo": "$20 k por mes",
+      "fecha_publicacion": "sin especificar",
+      "portal": "Computrabajo",
+      "liga": "https://mx.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-docente-de-matematicas-bilingue-primaria-alta-en-miguel-hidalgo-0BD45B862BCBA97761373E686DCF3405?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+      "tambien_en": [],
+      "extracto": "Objetivo del puesto Planificar, impartir y evaluar la asignatura de Matemáticas en inglés para alumnos de Primaria Superior, promoviendo el desarrollo del pensamiento lógico-matemático mediante metodologías activas y de resolución de problemas, en un entorno bilingüe de…",
+      "busquedas": [
+        "docente matemáticas"
+      ],
+      "fuentes": [
+        "SerpApi"
+      ]
+    },
+    {
+      "puesto": "Auxiliar Contable",
+      "empresa": "Servicios Corporativos",
+      "ubicacion": "Cuauhtémoc, Ciudad de México",
+      "estado": "Ciudad de México",
+      "modalidad": "no remoto",
+      "sueldo": "$18,000 al mes",
+      "fecha_publicacion": "2026-12-18",
+      "portal": "Portal del Empleo",
+      "fuentes": [
+        "Portal del Empleo"
+      ],
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21265769-AUXILIAR-CONTABLE",
+      "tambien_en": [],
+      "extracto": "Experiencia en contabilidad general, dispersion de cuentas y manejo del ERP SInube indispensable.",
+      "busquedas": [
+        "contable"
+      ]
+    },
+    {
+      "puesto": "Analista de asuntos regulatorios",
+      "empresa": "DEWIMED S.A.",
+      "ubicacion": "Tlalpan, Ciudad de México",
+      "estado": "Ciudad de México",
+      "modalidad": "no remoto",
+      "sueldo": "$13,000 – $13,500 al mes",
+      "fecha_publicacion": "2026-12-16",
+      "portal": "Portal del Empleo",
+      "fuentes": [
+        "Portal del Empleo"
+      ],
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21285747-ANALISTA-DE-ASUNTOS-REGULATORIOS",
+      "tambien_en": [],
+      "extracto": "Empresa líder dedicada a la venta, fabricación y distribución de equipo médico e instrumental solicita personal como Analista de asuntos regulatorios. Requisitos: Escolaridad: Ing. Biomédica, Ing. Bioquímico, Ing, Químico. Ing. Farmacéutica, QFB, QFI, QBP. (Estudios concluidos…",
+      "busquedas": [
+        "analista"
+      ]
+    },
+    {
+      "puesto": "Auxiliar Contable",
+      "empresa": "SIOS",
+      "ubicacion": "Pachuca de Soto, Hidalgo",
+      "estado": "Hidalgo",
+      "modalidad": "no remoto",
+      "sueldo": "$11,000 al mes",
+      "fecha_publicacion": "2026-12-15",
+      "portal": "Portal del Empleo",
+      "fuentes": [
+        "Portal del Empleo"
+      ],
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21281554-AUXILIAR-CONTABLE",
+      "tambien_en": [],
+      "extracto": "- Lic. en Contabilidad - 2 años mínimo comprobable en el sector inmobiliario - Sueldo base - Bonos por productividad - Prestaciones de ley - Horario: Lunes a viernes de 8:30 am - 5:00 pm. Sábados de 8:30 am - 2:00 pm.",
+      "busquedas": [
+        "contable"
+      ]
+    },
+    {
+      "puesto": "Analista de Comercio Exterior",
+      "empresa": "INGENIERIA, SERVICIOS Y APLICACIONES",
+      "ubicacion": "Mineral de la Reforma, Hidalgo",
+      "estado": "Hidalgo",
+      "modalidad": "no remoto",
+      "sueldo": "$10,000 – $15,000 al mes",
+      "fecha_publicacion": "2026-12-15",
+      "portal": "Portal del Empleo",
+      "fuentes": [
+        "Portal del Empleo"
+      ],
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21281426-ANALISTA-DE-COMERCIO-EXTERIOR",
+      "tambien_en": [],
+      "extracto": "Empresa especializada en manufactura y maquinado CNC de precisión, orientada a la exportación, busca integrar a su equipo un profesional en Comercio Exterior, organizado, proactivo y con capacidad de aprendizaje y seguimiento. Objetivo del puesto Administrar los pedidos de…",
+      "busquedas": [
+        "analista"
+      ]
+    },
+    {
+      "puesto": "Asesor de Finanzas",
+      "empresa": "CONSULTORIA ARAGON B.C.H.",
+      "ubicacion": "Venustiano Carranza, Ciudad de México",
+      "estado": "Ciudad de México",
+      "modalidad": "no remoto",
+      "sueldo": "$10,000 – $15,000 al mes",
+      "fecha_publicacion": "2026-12-16",
+      "portal": "Portal del Empleo",
+      "fuentes": [
+        "Portal del Empleo"
+      ],
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21061836-ASESOR-DE-FINANZAS",
+      "tambien_en": [],
+      "extracto": "Asesor de Finanzas Sin Experiencia",
+      "busquedas": [
+        "finanzas"
+      ]
+    },
+    {
+      "puesto": "Analista de Crédito",
+      "empresa": "Central de Crédito Sears/Sanborns",
+      "ubicacion": "Cuauhtémoc, Ciudad de México",
+      "estado": "Ciudad de México",
+      "modalidad": "no remoto",
+      "sueldo": "$11,535 al mes",
+      "fecha_publicacion": "2026-12-15",
+      "portal": "Portal del Empleo",
+      "fuentes": [
+        "Portal del Empleo"
+      ],
+      "liga": "https://www.empleo.gob.mx/puesto-de-trabajo/vacante/21285001-ANALISTA-DE-CR%C3%89DITO",
+      "tambien_en": [],
+      "extracto": "Revisar y analizar solicitudes de crédito, validar información y documentación, consultar los sistemas autorizados, identificar riesgos y posibles inconsistencias, registrar resultados y dar seguimiento a las operaciones crediticias, para contribuir a una adecuada evaluación y…",
+      "busquedas": [
+        "analista"
+      ]
+    }
+  ]
+}
