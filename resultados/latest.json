@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-17",
-  "generado": "2026-12-17T11:00:18-06:00",
+  "generado": "2026-12-17T21:03:08-06:00",
   "pais": "mx",
   "publicadas": "3days",
   "consultas": [
@@ -64,11 +64,72 @@
       "encontradas": 4,
       "en_zona_o_remotas": 0,
       "nuevas": 0
+    },
+    {
+      "fuente": "JSearch",
+      "consulta": "analista presupuestal",
+      "error": "Se agotó la cuota de JSearch (HTTP 429). Consultas sin hacer: 1 (incluida la rechazada)."
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "analista presupuestal",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "analista financiero jr",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "auxiliar contable",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "analista contable jr",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "control presupuestal",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "profesor finanzas economía",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "analista de datos financieros",
+      "encontradas": 10,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
+    },
+    {
+      "fuente": "SerpApi",
+      "consulta": "docente matemáticas",
+      "encontradas": 0,
+      "en_zona_o_remotas": 0,
+      "nuevas": 0
     }
   ],
   "portal_empleo": {
     "url": "https://www.empleo.gob.mx",
-    "consultado": "2026-12-17T11:00:18-06:00",
+    "consultado": "2026-12-17T21:03:08-06:00",
     "publicadas_desde": "2026-12-14",
     "terminos": [
       "analista",
@@ -84,21 +145,21 @@
         "estado": "Ciudad de México",
         "paginas": 4,
         "revisadas": 200,
-        "recientes": 161,
-        "coinciden": 4
+        "recientes": 171,
+        "coinciden": 3
       },
       {
         "estado": "Estado de México",
         "paginas": 2,
         "revisadas": 100,
-        "recientes": 61,
+        "recientes": 68,
         "coinciden": 0
       },
       {
         "estado": "Hidalgo",
         "paginas": 1,
         "revisadas": 50,
-        "recientes": 27,
+        "recientes": 26,
         "coinciden": 2
       },
       {
@@ -112,11 +173,11 @@
         "estado": "Puebla",
         "paginas": 2,
         "revisadas": 100,
-        "recientes": 76,
+        "recientes": 75,
         "coinciden": 2
       }
     ],
-    "nuevas": 8
+    "nuevas": 0
   },
   "errores": [
     {
@@ -137,23 +198,25 @@
       "total_dia": 0
     },
     "SerpApi": {
-      "encontradas": 14,
-      "aceptadas": 1,
+      "encontradas": 10,
+      "aceptadas": 0,
       "total_dia": 1
     },
     "Portal del Empleo": {
       "encontradas": 500,
-      "aceptadas": 8,
+      "aceptadas": 7,
       "total_dia": 8
     },
     "compartidas_jsearch_serpapi": 0
   },
-  "descartadas": 4,
+  "descartadas": 7,
   "descartadas_por_ubicacion": {
+    "Monterrey, N.L.": 2,
     "Elmhurst, IL, Estados Unidos": 1,
     "Lincolnwood, IL, Estados Unidos": 1,
     "Oak Park, IL, Estados Unidos": 1,
-    "Oakbrook Terrace, IL, Estados Unidos": 1
+    "Oakbrook Terrace, IL, Estados Unidos": 1,
+    "Torreón, Coah.": 1
   },
   "descartadas_detalle": [
     {
@@ -191,6 +254,33 @@
       "estado": null,
       "pais": null,
       "portal": "Mathnasium (ID: 3203007)"
+    },
+    {
+      "puesto": "Analista de análisis financiero",
+      "empresa": "CLUB SANTOS LAGUNA",
+      "ubicacion": "Torreón, Coah.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "OCC"
+    },
+    {
+      "puesto": "Analista de FP&A y Modelado Financiero",
+      "empresa": "Wonderful Citrus LLC",
+      "ubicacion": "Monterrey, N.L.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "JobLeads"
+    },
+    {
+      "puesto": "Analista Financiero Costos",
+      "empresa": "SERVICIOS ADMINISTRATIVOS TREBOL, SA DE CV",
+      "ubicacion": "Monterrey, N.L.",
+      "ciudad": null,
+      "estado": null,
+      "pais": null,
+      "portal": "OCC"
     }
   ],
   "vacantes": [
