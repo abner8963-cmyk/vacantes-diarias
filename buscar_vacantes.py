@@ -8,6 +8,8 @@ Especificación usada:   https://openwebninja.s3.us-east-1.amazonaws.com/portal/
 
 JSearch y SerpApi leen JSEARCH_API_KEY y SERPAPI_KEY del entorno y usan la biblioteca
 estándar; el Portal del Empleo necesita Playwright (si falta, se registra en «errores» y se sigue).
+SerpApi permite hasta 10 búsquedas por corrida y 250 por ciclo. El límite diario de 10
+se puede omitir en una corrida manual.
 """
 import json
 import os
@@ -206,6 +208,7 @@ def buscar(consulta, clave, uso):
 
 # ---------- SerpApi ----------
 LIMITE_SERPAPI = 250
+LIMITE_DIA_SERPAPI = 10
 
 
 def pedir_serpapi(ruta, clave, **params):
@@ -799,13 +802,11 @@ def main():
             print(f"[{consulta}] {msg}")
             detalle.append({"fuente": "JSearch", "consulta": consulta, "error": msg})
             errores.append({"fuente": "JSearch", "error": msg})
-            codigo = 1
             break
         except ErrorClave as e:
             print(f"[{consulta}] {e}")
             detalle.append({"fuente": "JSearch", "consulta": consulta, "error": str(e)[:200]})
             errores.append({"fuente": "JSearch", "error": str(e)[:300]})
-            codigo = 1
             break
         except Exception as e:  # red, tiempo de espera, JSON inválido
             msg = str(e)[:200]
@@ -819,17 +820,25 @@ def main():
 
     # ---- SerpApi ----
     s = uso.setdefault("serpapi", {})
+    s["limite_dia"] = LIMITE_DIA_SERPAPI
+    historial = s.setdefault("historial", {})
+    hoy_serpapi = historial.get(dia, 0)
+    ignorar_dia = ignorar_limite_dia()
     llave = os.environ.get("SERPAPI_KEY", "").strip()
     respaldo = os.environ.get("GITHUB_EVENT_NAME") == "schedule" and s.get("ultima_ok") == dia
     limite = 0
     if not llave:
         codigo = 1
         errores.append({"fuente": "SerpApi", "error": "Falta el secreto SERPAPI_KEY."})
+    elif not ignorar_dia and hoy_serpapi >= LIMITE_DIA_SERPAPI:
+        print(f"SerpApi: límite diario alcanzado ({hoy_serpapi}/{LIMITE_DIA_SERPAPI} hoy, "
+              f"{s.get('consultas_ciclo', 0)}/{LIMITE_SERPAPI} este ciclo). No se consulta la API.")
     elif not respaldo:
         limite = preparar_serpapi(s, llave, dia, errores)
+        if not ignorar_dia:
+            limite = min(limite, LIMITE_DIA_SERPAPI - hoy_serpapi)
     serpapi_ok = False
     for consulta in CONSULTAS[:limite]:
-        historial = s["historial"]
         historial[dia] = historial.get(dia, 0) + 1
         s["consultas_ciclo"] += 1
         guardar_uso(uso)
@@ -863,7 +872,6 @@ def main():
             detalle.append({"fuente": "SerpApi", "consulta": consulta, "error": msg})
             errores.append({"fuente": "SerpApi", "error": f"{consulta}: {msg}"})
             if estado in (401, 403, 429):
-                codigo = 1
                 break
             continue
         serpapi_ok = True
@@ -933,12 +941,15 @@ def main():
         archivo_dia.write_text(texto, encoding="utf-8")
         (CARPETA / "latest.json").write_text(texto, encoding="utf-8")
     else:
+        codigo = 1
         print("Ninguna fuente respondió; no se modifican los resultados.")
 
     linkedin_anterior, linkedin_actual = contar_linkedin(aceptados)
     resumen = (f"## Vacantes del {dia}\n\n**{len(vacantes)}** vacantes en la zona, remotas o sin especificar "
                f"({sin_especificar} sin especificar) · {len(descartadas)} descartadas por ubicación · "
                f"consultas JSearch: {uso['consultas_dia']}/{LIMITE_DIA} hoy, {uso['consultas_ciclo']}/{LIMITE_CICLO} este ciclo · "
+               f"consultas SerpApi: {historial.get(dia, 0)}/{LIMITE_DIA_SERPAPI} hoy, "
+               f"{s.get('consultas_ciclo', 0)}/{LIMITE_SERPAPI} este ciclo · "
                f"{PORTAL}: {nuevas_portal} nuevas en {resumen_portal.get('peticiones', 0)} peticiones\n\n"
                + lineas + f"- Compartidas por JSearch y SerpApi en el día: {compartidas}\n\n"
                + "\n".join(f"- {p}: {n}" for p, n in salida["por_portal"].items()) + "\n"
