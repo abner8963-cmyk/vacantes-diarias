@@ -1,7 +1,7 @@
 {
   "ciclo": "2026-12-19",
-  "consultas_ciclo": 56,
-  "dia": "2026-12-28",
+  "consultas_ciclo": 64,
+  "dia": "2026-12-29",
   "consultas_dia": 8,
   "limite_dia": 8,
   "limite_ciclo": 190,
@@ -34,9 +34,10 @@
     "2026-12-24": 8,
     "2026-12-25": 8,
     "2026-12-27": 8,
-    "2026-12-28": 8
+    "2026-12-28": 8,
+    "2026-12-29": 8
   },
-  "ultima_corrida_ok": "2026-12-28",
+  "ultima_corrida_ok": "2026-12-29",
   "serpapi": {
     "historial": {
       "2026-12-16": 16,
@@ -48,16 +49,17 @@
       "2026-12-24": 8,
       "2026-12-25": 8,
       "2026-12-27": 8,
-      "2026-12-28": 8
+      "2026-12-28": 8,
+      "2026-12-29": 8
     },
     "ciclo": "2027-01-17",
     "plan_renewal_date": "2027-01-17",
     "limite_ciclo": 250,
-    "total_searches_left": 170,
-    "this_month_usage": 80,
+    "total_searches_left": 162,
+    "this_month_usage": 88,
     "searches_per_month": 250,
-    "consultas_ciclo": 104,
-    "ultima_ok": "2026-12-28",
+    "consultas_ciclo": 112,
+    "ultima_ok": "2026-12-29",
     "limite_dia": 10
   }
 }
